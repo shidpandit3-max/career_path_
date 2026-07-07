@@ -1,0 +1,1367 @@
+Department,JobRole,Age,YearsAtCompany,CareerCluster,CareerClusterLabel,PromotionGapRatio,PromotionGapScore,RoleStagnationIndex,TrainingIntensityScore,ManagerStabilityIndicator,RetentionOpportunity,SuggestedAction,TrainingNeedIndicator,ManagerStabilityImpact,Attrition,JobSatisfaction,EnvironmentSatisfaction
+Sales,Sales Executive,41,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0,0.833333333,FALSE,No Action Needed,High Need,Stable,1,4,2
+Research & Development,Research Scientist,49,10,2,Promotion-Stalled,0.1,Medium,0.7,0.3,0.7,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,37,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Research & Development,Research Scientist,33,8,2,Promotion-Stalled,0.375,High,0.875,0.375,0,TRUE,Training + Promotion Review,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,27,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Laboratory Technician,32,7,2,Promotion-Stalled,0.428571429,High,1,0.285714286,0.857142857,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,59,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Laboratory Technician,30,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Manufacturing Director,38,9,2,Promotion-Stalled,0.111111111,Medium,0.777777778,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Healthcare Representative,36,7,4,High-Risk Stagnation,1,High,1,0.428571429,1,TRUE,Training + Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,35,5,0,Fast-Track Performer,0,Low,0.8,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Laboratory Technician,29,9,2,Promotion-Stalled,0,Low,0.555555556,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Research Scientist,31,5,4,High-Risk Stagnation,0.8,High,0.4,0.2,0.6,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Laboratory Technician,34,2,4,High-Risk Stagnation,0.5,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Laboratory Technician,28,4,0,Fast-Track Performer,0,Low,0.5,1,0.75,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Research & Development,Manufacturing Director,29,10,4,High-Risk Stagnation,0.8,High,0.9,0.1,0.8,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Research Scientist,32,6,0,Fast-Track Performer,0,Low,0.333333333,0.833333333,0.833333333,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Laboratory Technician,22,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Scientist,38,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,24,4,0,Fast-Track Performer,0.25,Medium,0.5,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Representative,36,5,0,Fast-Track Performer,0,Low,0.6,0.8,0.6,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Research Director,34,12,2,Promotion-Stalled,0.166666667,Medium,0.5,0.333333333,0.916666667,FALSE,No Action Needed,High Need,Stable,0,2,1
+Research & Development,Research Scientist,21,0,1,Early-Career Explorer,0,Low,0,6,1,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,34,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Research & Development,Manager,53,14,2,Promotion-Stalled,0.285714286,Medium,0.928571429,0.214285714,0.571428571,TRUE,Role Rotation,High Need,Stable,0,3,3
+Research & Development,Research Scientist,32,10,0,Fast-Track Performer,0.6,High,0.2,0.5,0.7,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Sales,Sales Executive,42,9,2,Promotion-Stalled,0.444444444,High,0.777777778,0.222222222,0.222222222,FALSE,No Action Needed,High Need,Low Stability,0,2,3
+Sales,Manager,46,2,4,High-Risk Stagnation,1,High,1,1,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,33,1,1,Early-Career Explorer,0,Low,1,3,0,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Research & Development,Healthcare Representative,44,4,0,Fast-Track Performer,0.25,Medium,0.5,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,30,10,0,Fast-Track Performer,0.1,Medium,0,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,39,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,4
+Research & Development,Research Scientist,24,2,1,Early-Career Explorer,1,High,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,2
+Research & Development,Research Scientist,43,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,50,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Representative,35,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,36,1,1,Early-Career Explorer,0,Low,1,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Sales,Sales Executive,33,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,35,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Laboratory Technician,27,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,4
+Research & Development,Laboratory Technician,26,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Executive,27,9,2,Promotion-Stalled,0.111111111,Medium,0.888888889,0,0.777777778,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Laboratory Technician,30,12,2,Promotion-Stalled,0.25,Medium,0.666666667,0.166666667,0.583333333,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Executive,34,9,4,High-Risk Stagnation,0.888888889,High,0.555555556,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Research Scientist,37,1,1,Early-Career Explorer,0,Low,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,46,9,0,Fast-Track Performer,0,Low,0.666666667,0.444444444,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,35,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,48,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Research & Development,Laboratory Technician,28,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Sales,Sales Executive,44,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Healthcare Representative,35,4,3,Stable Long-Term Contributor,0.5,High,0,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Executive,26,2,3,Stable Long-Term Contributor,0,Low,1,1,0,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Research & Development,Research Director,33,15,2,Promotion-Stalled,0.533333333,High,0.933333333,0.066666667,0.8,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,35,9,2,Promotion-Stalled,0.111111111,Medium,0.888888889,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Laboratory Technician,35,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,31,7,2,Promotion-Stalled,0.142857143,Medium,1,0.428571429,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,37,7,3,Stable Long-Term Contributor,0,Low,0.714285714,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Manufacturing Director,32,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Laboratory Technician,38,10,4,High-Risk Stagnation,0.9,High,0.3,0.2,0.9,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Healthcare Representative,36,17,2,Promotion-Stalled,0.705882353,High,0.823529412,0.117647059,0.470588235,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Research & Development,Manager,55,5,3,Stable Long-Term Contributor,0,Low,0,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Manufacturing Director,36,6,3,Stable Long-Term Contributor,0,Low,0.833333333,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,45,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Research & Development,Research Scientist,35,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,36,1,3,Stable Long-Term Contributor,0,Low,0,0,0,FALSE,No Action Needed,High Need,Low Stability,1,3,4
+Sales,Sales Executive,59,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Scientist,29,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Scientist,31,1,1,Early-Career Explorer,1,High,1,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Research Scientist,32,10,2,Promotion-Stalled,0,Low,0.4,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Laboratory Technician,36,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Manufacturing Director,31,11,2,Promotion-Stalled,0.090909091,Medium,0.636363636,0.181818182,0.727272727,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Executive,35,15,2,Promotion-Stalled,0.133333333,Medium,0.866666667,0.133333333,0.533333333,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Director,45,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Director,37,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Human Resources,Human Resources,46,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Laboratory Technician,30,10,2,Promotion-Stalled,0.3,Medium,0.8,0.1,0,TRUE,Role Rotation,High Need,Low Stability,0,4,4
+Research & Development,Research Scientist,35,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.5,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Sales Executive,55,1,1,Early-Career Explorer,1,High,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Research Scientist,38,13,2,Promotion-Stalled,0.076923077,Medium,0.846153846,0.230769231,0.692307692,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Manufacturing Director,34,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Manufacturing Director,56,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.5,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Representative,23,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,51,4,0,Fast-Track Performer,0,Low,0.5,1,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,30,11,4,High-Risk Stagnation,0.909090909,High,0.909090909,0.272727273,0.727272727,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,46,9,2,Promotion-Stalled,0.444444444,High,0.888888889,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,1,4,3
+Sales,Sales Executive,51,10,2,Promotion-Stalled,0.1,Medium,0.7,0.2,0,FALSE,No Action Needed,High Need,Low Stability,0,4,3
+Sales,Sales Executive,30,11,2,Promotion-Stalled,0.181818182,Medium,0.727272727,0.363636364,0.636363636,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Healthcare Representative,46,10,0,Fast-Track Performer,0.9,High,0.9,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Executive,32,11,2,Promotion-Stalled,0.454545455,High,0.727272727,0,0.636363636,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Research Director,54,4,0,Fast-Track Performer,0,Low,0.75,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,24,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,28,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,44,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Human Resources,Human Resources,37,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Research Scientist,32,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,4
+Research & Development,Laboratory Technician,20,1,1,Early-Career Explorer,1,High,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,4
+Research & Development,Research Scientist,34,16,2,Promotion-Stalled,0.125,Medium,0.8125,0.1875,0.625,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Healthcare Representative,37,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Human Resources,Manager,59,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Research Director,50,8,3,Stable Long-Term Contributor,0,Low,0.375,0.125,0.875,FALSE,No Action Needed,High Need,Stable,0,2,1
+Sales,Sales Executive,25,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.166666667,0.5,FALSE,No Action Needed,High Need,Stable,1,3,3
+Research & Development,Research Scientist,25,2,4,High-Risk Stagnation,1,High,1,1,0.5,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,22,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Healthcare Representative,51,13,2,Promotion-Stalled,0.923076923,High,0.923076923,0.076923077,0.615384615,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Laboratory Technician,34,9,2,Promotion-Stalled,0,Low,0.777777778,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,1,3,1
+Human Resources,Manager,54,5,4,High-Risk Stagnation,0.8,High,0.6,0.6,0.8,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,24,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,34,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Sales,Sales Executive,37,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Manager,34,11,0,Fast-Track Performer,0.454545455,High,0.909090909,0.545454545,0.727272727,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Executive,36,9,0,Fast-Track Performer,0.222222222,Medium,0.777777778,0.666666667,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Laboratory Technician,36,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Research Scientist,30,10,2,Promotion-Stalled,0,Low,0.7,0.2,0.9,FALSE,No Action Needed,High Need,Stable,0,3,1
+Sales,Sales Executive,33,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Research Scientist,56,5,4,High-Risk Stagnation,0.8,High,0.8,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,1,2,2
+Sales,Sales Executive,31,7,4,High-Risk Stagnation,1,High,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Research & Development,Research Scientist,26,5,4,High-Risk Stagnation,0.8,High,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Representative,19,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Research & Development,Laboratory Technician,22,2,4,High-Risk Stagnation,1,High,0.5,1,0.5,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,49,15,2,Promotion-Stalled,0.333333333,Medium,0.733333333,0.133333333,0.733333333,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,43,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Sales Executive,50,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Executive,31,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Sales,Sales Executive,41,9,2,Promotion-Stalled,0,Low,0.777777778,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,3,3
+Human Resources,Human Resources,26,8,4,High-Risk Stagnation,0.625,High,0.875,0.375,0.875,TRUE,Training + Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,36,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0,0.333333333,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Manufacturing Director,51,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Sales,Sales Executive,39,15,2,Promotion-Stalled,0.333333333,Medium,0.733333333,0.066666667,0.6,FALSE,No Action Needed,High Need,Stable,0,3,4
+Sales,Sales Executive,25,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Human Resources,Human Resources,30,11,2,Promotion-Stalled,0.363636364,High,0.818181818,0.181818182,0.636363636,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Research & Development,Laboratory Technician,32,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Research Scientist,45,6,3,Stable Long-Term Contributor,0,Low,0.833333333,0.333333333,0.5,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Research Scientist,38,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,30,5,0,Fast-Track Performer,0,Low,0.8,0.8,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,32,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Research Scientist,30,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,30,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Manager,41,7,4,High-Risk Stagnation,1,High,0.857142857,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Laboratory Technician,41,5,3,Stable Long-Term Contributor,0.2,Medium,0,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,19,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,35,10,2,Promotion-Stalled,0,Low,0.8,0.3,0.6,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Representative,53,7,4,High-Risk Stagnation,0.571428571,High,1,0.428571429,0.714285714,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,45,17,2,Promotion-Stalled,0,Low,0.529411765,0.117647059,0.882352941,FALSE,No Action Needed,High Need,Stable,0,2,2
+Sales,Sales Executive,32,9,2,Promotion-Stalled,0.333333333,Medium,0.888888889,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Manufacturing Director,29,10,2,Promotion-Stalled,0,Low,0.7,0.1,0.9,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Manufacturing Director,51,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Research Scientist,58,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,40,12,2,Promotion-Stalled,0.166666667,Medium,0.916666667,0.166666667,0.916666667,TRUE,Role Rotation,High Need,Stable,0,4,3
+Sales,Sales Representative,34,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,22,2,4,High-Risk Stagnation,1,High,1,3,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,27,2,4,High-Risk Stagnation,1,High,1,0.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,28,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,57,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,27,1,3,Stable Long-Term Contributor,0,Low,1,2,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Manager,50,5,0,Fast-Track Performer,0.8,High,0.8,1,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Scientist,41,9,2,Promotion-Stalled,0.111111111,Medium,0.888888889,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,3,1
+Sales,Sales Executive,30,10,2,Promotion-Stalled,0.7,High,0.9,0.2,0.4,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Sales Executive,38,8,3,Stable Long-Term Contributor,0,Low,0.375,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Scientist,32,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,27,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.2,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Sales,Sales Representative,19,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Laboratory Technician,36,8,4,High-Risk Stagnation,0.875,High,0.875,0.375,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Laboratory Technician,30,12,2,Promotion-Stalled,0.5,High,0.75,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,45,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,56,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,33,3,3,Stable Long-Term Contributor,0,Low,0.333333333,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Laboratory Technician,19,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,2
+Research & Development,Laboratory Technician,38,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,31,4,3,Stable Long-Term Contributor,0,Low,0.5,0,0.5,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Scientist,34,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Representative,41,4,0,Fast-Track Performer,0,Low,0.75,1.25,0.5,FALSE,No Action Needed,Adequate,Stable,1,2,2
+Research & Development,Laboratory Technician,50,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,53,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,33,8,0,Fast-Track Performer,0.125,Medium,0.875,0.625,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Manufacturing Director,34,10,2,Promotion-Stalled,0.1,Medium,0.9,0.2,0.9,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Healthcare Representative,51,7,0,Fast-Track Performer,0.142857143,Medium,1,0.857142857,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Research Scientist,27,7,2,Promotion-Stalled,0,Low,1,0.285714286,0.428571429,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Manufacturing Director,35,1,3,Stable Long-Term Contributor,0,Low,0,1,1,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Research & Development,Research Scientist,43,5,3,Stable Long-Term Contributor,0.4,High,0.8,0.6,0.4,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,37,8,2,Promotion-Stalled,0.125,Medium,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,35,6,0,Fast-Track Performer,0.166666667,Medium,0.333333333,0.833333333,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Manufacturing Director,42,5,0,Fast-Track Performer,0,Low,0.6,1,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,38,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Manufacturing Director,38,7,2,Promotion-Stalled,0.142857143,Medium,1,0.428571429,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,27,2,4,High-Risk Stagnation,1,High,1,0.5,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Manufacturing Director,49,7,2,Promotion-Stalled,0.142857143,Medium,1,0,1,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Research Scientist,34,5,0,Fast-Track Performer,0.4,High,0.6,0.8,0,TRUE,Promotion Review,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,40,7,3,Stable Long-Term Contributor,0.428571429,High,0.285714286,0.285714286,1,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Research & Development,Healthcare Representative,38,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,2
+Sales,Sales Executive,29,10,2,Promotion-Stalled,0.1,Medium,0.4,0.3,0.9,FALSE,No Action Needed,High Need,Stable,1,4,2
+Research & Development,Research Scientist,22,4,3,Stable Long-Term Contributor,0.5,High,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,36,8,3,Stable Long-Term Contributor,0.125,Medium,0.125,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Healthcare Representative,40,3,0,Fast-Track Performer,0,Low,0.666666667,1.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,46,4,3,Stable Long-Term Contributor,0,Low,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,32,14,2,Promotion-Stalled,0.642857143,High,0.571428571,0.142857143,0.571428571,FALSE,No Action Needed,High Need,Stable,1,4,4
+Research & Development,Manufacturing Director,30,11,2,Promotion-Stalled,0.454545455,High,0.727272727,0.181818182,0.727272727,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Sales,Sales Executive,27,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Research Director,51,10,0,Fast-Track Performer,0.4,High,0.9,0.5,0.7,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,30,5,0,Fast-Track Performer,0,Low,0.4,1,0.8,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Sales,Manager,41,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Sales,Sales Executive,30,6,0,Fast-Track Performer,0,Low,0.5,0.833333333,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,1,1,3
+Research & Development,Research Scientist,29,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.333333333,0.166666667,0.833333333,FALSE,No Action Needed,High Need,Stable,1,3,3
+Sales,Sales Executive,54,6,0,Fast-Track Performer,0,Low,0.333333333,0.666666667,0.833333333,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,36,13,2,Promotion-Stalled,0.230769231,Medium,0.846153846,0.230769231,0.538461538,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Research Scientist,33,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Director,37,10,2,Promotion-Stalled,0,Low,0.8,0.1,0.7,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Sales Executive,38,16,0,Fast-Track Performer,0.3125,Medium,0.625,0.375,0.8125,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,31,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,59,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Sales,Sales Representative,37,9,2,Promotion-Stalled,0.555555556,High,0.888888889,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,29,11,0,Fast-Track Performer,0.363636364,High,0.909090909,0.454545455,0.090909091,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Sales,Sales Executive,35,10,2,Promotion-Stalled,0,Low,0.7,0.3,0.8,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Research Scientist,29,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Research & Development,Laboratory Technician,52,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Human Resources,Human Resources,59,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Manager,50,7,3,Stable Long-Term Contributor,0,Low,0,0.428571429,0.857142857,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,33,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,4,3
+Sales,Manager,43,17,2,Promotion-Stalled,0.058823529,Medium,0.764705882,0.176470588,0.529411765,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,33,9,2,Promotion-Stalled,0.111111111,Medium,0.777777778,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,1,1,1
+Sales,Sales Representative,32,4,0,Fast-Track Performer,0.25,Medium,0.75,1.25,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Laboratory Technician,32,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Research & Development,Laboratory Technician,39,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,3
+Sales,Sales Executive,32,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,41,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Research Scientist,40,9,2,Promotion-Stalled,0.444444444,High,0.888888889,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Director,31,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,33,2,3,Stable Long-Term Contributor,0,Low,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,34,11,2,Promotion-Stalled,0.454545455,High,0.818181818,0.272727273,0.818181818,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,37,3,3,Stable Long-Term Contributor,0,Low,0.333333333,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manufacturing Director,45,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Manufacturing Director,37,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Research & Development,Research Scientist,29,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.166666667,0.833333333,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Research Scientist,42,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,29,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,25,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Laboratory Technician,42,9,4,High-Risk Stagnation,0.777777778,High,0.666666667,0.444444444,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,51,1,3,Stable Long-Term Contributor,0,Low,0,0,0,FALSE,No Action Needed,High Need,Low Stability,0,4,3
+Research & Development,Laboratory Technician,31,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Research & Development,Laboratory Technician,32,5,3,Stable Long-Term Contributor,0,Low,0.2,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,38,8,4,High-Risk Stagnation,0.875,High,0.875,0,0.625,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,32,6,0,Fast-Track Performer,0,Low,0.333333333,0.833333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Manager,46,7,4,High-Risk Stagnation,1,High,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,28,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Executive,29,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Healthcare Representative,31,9,4,High-Risk Stagnation,0.777777778,High,0,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Healthcare Representative,25,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.5,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Laboratory Technician,36,15,2,Promotion-Stalled,0.666666667,High,0.866666667,0.266666667,0.733333333,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Manager,47,10,4,High-Risk Stagnation,0.9,High,0.7,0.2,0.9,FALSE,No Action Needed,High Need,Stable,1,2,1
+Research & Development,Research Scientist,28,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Executive,37,5,0,Fast-Track Performer,0,Low,0.8,1,0.2,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Research & Development,Research Scientist,21,3,0,Fast-Track Performer,0.333333333,Medium,0.666666667,1.333333333,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Research Director,37,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Manager,35,7,0,Fast-Track Performer,0.857142857,High,1,0.857142857,0.285714286,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,38,8,4,High-Risk Stagnation,0.875,High,0,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Manufacturing Director,26,6,0,Fast-Track Performer,0.166666667,Medium,0.833333333,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Director,50,10,0,Fast-Track Performer,0.1,Medium,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Research Director,53,5,0,Fast-Track Performer,0.2,Medium,0.6,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Executive,29,10,2,Promotion-Stalled,0,Low,0.7,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Laboratory Technician,55,10,0,Fast-Track Performer,0,Low,0.7,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Healthcare Representative,26,5,4,High-Risk Stagnation,0.6,High,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Research Scientist,37,17,2,Promotion-Stalled,0.294117647,Medium,0.705882353,0.176470588,0.411764706,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,44,1,3,Stable Long-Term Contributor,0,Low,0,0,0,FALSE,No Action Needed,High Need,Low Stability,1,3,4
+Research & Development,Healthcare Representative,38,2,4,High-Risk Stagnation,0.5,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,26,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Research & Development,Research Scientist,28,5,3,Stable Long-Term Contributor,0,Low,0.6,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Director,49,3,0,Fast-Track Performer,0.333333333,Medium,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,36,8,4,High-Risk Stagnation,0.875,High,0,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Representative,31,2,4,High-Risk Stagnation,1,High,1,2.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,26,8,4,High-Risk Stagnation,0.875,High,0.875,0,0.5,FALSE,No Action Needed,High Need,Stable,1,4,4
+Research & Development,Research Scientist,37,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Laboratory Technician,18,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Sales,Sales Executive,35,11,2,Promotion-Stalled,0.545454545,High,0.818181818,0.272727273,0.818181818,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,36,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Manufacturing Director,51,4,3,Stable Long-Term Contributor,0.25,Medium,0.25,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Representative,18,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,28,8,3,Stable Long-Term Contributor,0,Low,0.375,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,1,2
+Sales,Sales Executive,31,8,4,High-Risk Stagnation,0.875,High,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Healthcare Representative,39,18,2,Promotion-Stalled,0.166666667,Medium,0.555555556,0.277777778,0.388888889,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Laboratory Technician,36,9,2,Promotion-Stalled,0,Low,0.888888889,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,2,2
+Sales,Sales Executive,32,13,2,Promotion-Stalled,0.307692308,Medium,0.615384615,0.230769231,0.615384615,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Research Director,38,10,2,Promotion-Stalled,0,Low,0.8,0.2,0.1,FALSE,No Action Needed,High Need,Low Stability,0,2,1
+Research & Development,Healthcare Representative,58,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,31,5,0,Fast-Track Performer,0,Low,0.4,0.8,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Human Resources,Human Resources,31,2,3,Stable Long-Term Contributor,0.5,High,1,0.5,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Research & Development,Research Scientist,31,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Manager,33,10,4,High-Risk Stagnation,0.8,High,0.6,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,43,8,0,Fast-Track Performer,0.125,Medium,0.875,0.625,0.875,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,49,7,3,Stable Long-Term Contributor,0,Low,0.142857143,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Research Scientist,52,8,4,High-Risk Stagnation,0.875,High,0.25,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Research & Development,Research Scientist,27,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Executive,32,13,2,Promotion-Stalled,0.846153846,High,0.923076923,0.153846154,0.692307692,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Executive,27,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Executive,31,7,2,Promotion-Stalled,0.142857143,Medium,1,0.428571429,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,32,7,2,Promotion-Stalled,0,Low,1,0,1,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Scientist,28,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Research & Development,Research Scientist,30,10,2,Promotion-Stalled,0.1,Medium,0.8,0.2,0.9,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Manufacturing Director,31,10,4,High-Risk Stagnation,0.8,High,0.9,0.2,0.9,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Sales,Sales Executive,39,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,4
+Sales,Sales Executive,33,7,0,Fast-Track Performer,0,Low,1,0.857142857,0.142857143,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Research Director,47,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.666666667,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,43,9,2,Promotion-Stalled,0,Low,0.777777778,0.333333333,0,FALSE,No Action Needed,High Need,Low Stability,0,3,3
+Sales,Sales Executive,27,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0,0.8,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Research Scientist,54,4,0,Fast-Track Performer,0,Low,0.75,1,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,43,1,1,Early-Career Explorer,0,Low,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Research Scientist,45,10,4,High-Risk Stagnation,0.9,High,0.9,0.3,0.8,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Sales,Sales Executive,40,4,3,Stable Long-Term Contributor,0,Low,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Laboratory Technician,29,7,0,Fast-Track Performer,0,Low,1,0.571428571,1,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Research & Development,Laboratory Technician,29,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,30,10,2,Promotion-Stalled,0.1,Medium,0.9,0.2,0.2,TRUE,Role Rotation,High Need,Low Stability,0,3,4
+Sales,Sales Executive,27,8,2,Promotion-Stalled,0,Low,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Manufacturing Director,37,6,3,Stable Long-Term Contributor,0,Low,0.333333333,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Research Director,38,11,2,Promotion-Stalled,0.181818182,Medium,0.909090909,0.272727273,0.818181818,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Manufacturing Director,31,11,2,Promotion-Stalled,0.363636364,High,0.818181818,0.181818182,0.909090909,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,29,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Manufacturing Director,35,16,0,Fast-Track Performer,0,Low,0.375,0.3125,0.8125,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Research Scientist,23,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,41,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Representative,47,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Director,42,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Sales,Sales Executive,29,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Human Resources,Human Resources,42,3,0,Fast-Track Performer,0.333333333,Medium,0.666666667,1.666666667,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Laboratory Technician,32,8,0,Fast-Track Performer,0,Low,0,0.5,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Manager,48,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Scientist,37,7,4,High-Risk Stagnation,0.857142857,High,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,30,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Executive,26,8,4,High-Risk Stagnation,0.875,High,0.875,0.375,0.875,TRUE,Training + Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,42,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Sales,Sales Representative,21,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Sales,Sales Executive,36,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Sales,Sales Executive,36,13,2,Promotion-Stalled,0.076923077,Medium,0.692307692,0.153846154,0.923076923,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Healthcare Representative,57,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,40,7,2,Promotion-Stalled,0.142857143,Medium,1,0.428571429,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Representative,21,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Representative,33,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,4
+Research & Development,Laboratory Technician,37,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manufacturing Director,46,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Sales,Sales Executive,41,8,4,High-Risk Stagnation,0.875,High,0.875,0.625,0.875,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Research & Development,Healthcare Representative,50,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Executive,40,6,0,Fast-Track Performer,0.166666667,Medium,0.666666667,1,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,3
+Research & Development,Research Scientist,31,2,4,High-Risk Stagnation,1,High,1,2.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Representative,21,1,3,Stable Long-Term Contributor,0,Low,0,0,0,FALSE,No Action Needed,High Need,Low Stability,1,2,3
+Research & Development,Research Scientist,29,3,0,Fast-Track Performer,0.333333333,Medium,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,35,1,1,Early-Career Explorer,0,Low,1,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Laboratory Technician,27,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,28,7,3,Stable Long-Term Contributor,0,Low,0.714285714,0.142857143,1,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Healthcare Representative,49,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Sales,Sales Executive,51,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Research Scientist,36,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Executive,34,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Research & Development,Manager,55,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.4,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Executive,24,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,30,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Research Scientist,26,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,1,1,3
+Research & Development,Research Scientist,22,2,3,Stable Long-Term Contributor,0.5,High,0.5,0.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Sales,Sales Executive,36,10,2,Promotion-Stalled,0.9,High,0.9,0.2,0,FALSE,No Action Needed,High Need,Low Stability,0,3,2
+Research & Development,Research Scientist,30,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Research & Development,Laboratory Technician,37,18,2,Promotion-Stalled,0.666666667,High,0.388888889,0.111111111,0.944444444,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,40,5,0,Fast-Track Performer,0.2,Medium,0.8,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,42,5,0,Fast-Track Performer,0.2,Medium,0.4,1,0.4,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Manufacturing Director,37,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Laboratory Technician,40,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Research Director,54,4,0,Fast-Track Performer,0.25,Medium,0.5,1,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Sales,Sales Executive,34,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,31,13,0,Fast-Track Performer,0.230769231,Medium,0.769230769,0.384615385,0.923076923,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,43,3,3,Stable Long-Term Contributor,0.333333333,Medium,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Healthcare Representative,43,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Executive,25,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,37,13,2,Promotion-Stalled,0.769230769,High,0.846153846,0.153846154,0.538461538,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Laboratory Technician,31,4,4,High-Risk Stagnation,0.75,High,0.5,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,56,7,4,High-Risk Stagnation,1,High,1,0,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,30,5,0,Fast-Track Performer,0.8,High,0.8,1.2,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Sales Executive,41,10,2,Promotion-Stalled,0,Low,0.7,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Laboratory Technician,28,10,3,Stable Long-Term Contributor,0.1,Medium,0,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Laboratory Technician,25,2,0,Fast-Track Performer,0,Low,1,2.5,1,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Manufacturing Director,52,5,0,Fast-Track Performer,0,Low,0.8,0.8,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,45,2,3,Stable Long-Term Contributor,0,Low,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Manager,52,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,42,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,30,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.4,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,46,10,0,Fast-Track Performer,0,Low,0.7,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,42,6,0,Fast-Track Performer,0,Low,0.833333333,0.666666667,0.666666667,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Sales,Sales Representative,24,5,0,Fast-Track Performer,0.2,Medium,0.6,0.8,0.8,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Sales,Sales Representative,34,2,3,Stable Long-Term Contributor,0.5,High,1,1.5,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,4
+Research & Development,Laboratory Technician,38,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Scientist,26,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,30,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Director,29,10,3,Stable Long-Term Contributor,0,Low,0.2,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Research Scientist,29,2,4,High-Risk Stagnation,0.5,High,1,1,0.5,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Human Resources,Human Resources,19,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,1
+Sales,Sales Executive,30,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Manager,57,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Laboratory Technician,30,11,2,Promotion-Stalled,0.545454545,High,0.636363636,0.181818182,0.636363636,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,60,18,2,Promotion-Stalled,0.722222222,High,0.722222222,0.277777778,0.611111111,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Manufacturing Director,47,5,3,Stable Long-Term Contributor,0,Low,0,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Director,46,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Laboratory Technician,35,5,4,High-Risk Stagnation,0.8,High,0.8,0.4,0.6,TRUE,Training + Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,54,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,34,7,4,High-Risk Stagnation,0.714285714,High,0.428571429,0.428571429,1,TRUE,Training + Promotion Review,Adequate,Stable,0,3,4
+Sales,Sales Executive,46,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,31,13,0,Fast-Track Performer,0,Low,0.615384615,0.461538462,0.615384615,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Manager,33,7,4,High-Risk Stagnation,1,High,0.857142857,0.285714286,1,FALSE,No Action Needed,High Need,Stable,1,3,2
+Research & Development,Laboratory Technician,33,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Sales,Sales Representative,30,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Healthcare Representative,35,8,3,Stable Long-Term Contributor,0,Low,0.875,0.25,0,TRUE,Role Rotation,High Need,Low Stability,0,3,4
+Research & Development,Healthcare Representative,31,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Human Resources,Human Resources,34,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Research & Development,Laboratory Technician,42,2,4,High-Risk Stagnation,1,High,1,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Sales,Sales Executive,36,10,4,High-Risk Stagnation,0.9,High,0.3,0.3,0.7,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Laboratory Technician,22,2,4,High-Risk Stagnation,0.5,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Sales,Sales Executive,48,9,2,Promotion-Stalled,0.666666667,High,0.777777778,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Manager,55,10,2,Promotion-Stalled,0.7,High,0.9,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,2,1
+Sales,Sales Executive,41,14,2,Promotion-Stalled,0.071428571,Medium,0.214285714,0.214285714,0.714285714,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Executive,35,11,2,Promotion-Stalled,0.545454545,High,0.818181818,0.181818182,0.818181818,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Laboratory Technician,39,8,3,Stable Long-Term Contributor,0,Low,0.375,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Executive,31,6,3,Stable Long-Term Contributor,0,Low,0.833333333,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Manufacturing Director,42,10,0,Fast-Track Performer,0.5,High,0.9,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,45,8,2,Promotion-Stalled,0.375,High,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Human Resources,Human Resources,26,7,3,Stable Long-Term Contributor,0.142857143,Medium,1,0.285714286,0,FALSE,No Action Needed,High Need,Low Stability,1,3,2
+Research & Development,Manufacturing Director,29,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Research Director,33,6,3,Stable Long-Term Contributor,0,Low,0.166666667,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,3,1
+Sales,Manager,31,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.2,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Sales,Sales Representative,18,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,1,2,2
+Sales,Sales Executive,40,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Healthcare Representative,41,8,2,Promotion-Stalled,0,Low,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,26,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,35,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,34,10,2,Promotion-Stalled,0.5,High,0.7,0.3,0.7,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,26,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Research & Development,Manufacturing Director,37,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Healthcare Representative,46,2,4,High-Risk Stagnation,0.5,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Manager,41,18,2,Promotion-Stalled,0.611111111,High,0.888888889,0.111111111,0.444444444,FALSE,No Action Needed,High Need,Stable,0,1,2
+Sales,Sales Executive,37,9,0,Fast-Track Performer,0.777777778,High,0.555555556,0.666666667,0.777777778,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Research Scientist,52,10,2,Promotion-Stalled,0.6,High,0.9,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,32,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Sales,Sales Representative,24,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,38,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Manufacturing Director,37,6,4,High-Risk Stagnation,0.666666667,High,0.833333333,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Research Scientist,24,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,26,5,0,Fast-Track Performer,0.2,Medium,0.6,1,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Laboratory Technician,24,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Sales,Sales Representative,25,7,3,Stable Long-Term Contributor,0,Low,0.571428571,0.142857143,0.857142857,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Laboratory Technician,24,6,0,Fast-Track Performer,0.166666667,Medium,0.5,0.666666667,0.333333333,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Representative,30,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,2
+Research & Development,Research Scientist,34,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,31,3,3,Stable Long-Term Contributor,0.333333333,High,0.333333333,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Research & Development,Laboratory Technician,35,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,31,7,4,High-Risk Stagnation,0.714285714,High,1,0.571428571,1,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Scientist,27,5,0,Fast-Track Performer,0,Low,0.6,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,37,3,1,Early-Career Explorer,0.333333333,High,0,1,0,TRUE,Promotion Review,Adequate,Low Stability,0,3,4
+Research & Development,Research Scientist,20,1,3,Stable Long-Term Contributor,0,Low,0,0,0,FALSE,No Action Needed,High Need,Low Stability,0,2,4
+Research & Development,Healthcare Representative,42,10,0,Fast-Track Performer,0.2,Medium,0.2,0.4,0.2,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Research Director,43,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Research Scientist,38,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,43,8,2,Promotion-Stalled,0.5,High,0.875,0.375,0.875,TRUE,Training + Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Manager,48,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Human Resources,Human Resources,44,2,3,Stable Long-Term Contributor,0,Low,1,0.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Representative,34,8,3,Stable Long-Term Contributor,0,Low,0.25,0.375,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Representative,27,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Sales,Sales Representative,21,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Manager,44,2,3,Stable Long-Term Contributor,0,Low,1,1,0.5,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,22,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,33,5,3,Stable Long-Term Contributor,0.2,Medium,0,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,32,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Scientist,30,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Sales,Sales Executive,53,14,2,Promotion-Stalled,0.571428571,High,0.5,0.142857143,0.714285714,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,34,10,4,High-Risk Stagnation,0.8,High,0.9,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,45,1,1,Early-Career Explorer,0,Low,1,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Research & Development,Laboratory Technician,26,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,37,10,2,Promotion-Stalled,0.7,High,0.7,0.2,0.8,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Sales,Sales Executive,29,6,0,Fast-Track Performer,0.166666667,Medium,0,0.833333333,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,35,17,2,Promotion-Stalled,0.647058824,High,0.647058824,0.176470588,0.470588235,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Healthcare Representative,33,13,2,Promotion-Stalled,0.307692308,Medium,0.846153846,0.153846154,0.538461538,TRUE,Role Rotation,High Need,Stable,0,4,3
+Human Resources,Human Resources,54,9,2,Promotion-Stalled,0.777777778,High,0.777777778,0.111111111,0.111111111,FALSE,No Action Needed,High Need,Low Stability,0,2,3
+Research & Development,Manufacturing Director,36,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,27,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0,0.25,FALSE,No Action Needed,High Need,Low Stability,0,4,1
+Research & Development,Research Scientist,20,1,1,Early-Career Explorer,1,High,0,5,1,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Research & Development,Research Scientist,33,10,4,High-Risk Stagnation,0.9,High,0.8,0.3,0.7,FALSE,No Action Needed,High Need,Stable,1,1,1
+Research & Development,Laboratory Technician,35,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,23,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Sales,Sales Executive,25,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,38,7,2,Promotion-Stalled,0,Low,1,0.285714286,0.714285714,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Research Scientist,29,10,0,Fast-Track Performer,0.2,Medium,0.7,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,48,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,27,6,3,Stable Long-Term Contributor,0,Low,0.833333333,0.5,0.666666667,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,37,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Healthcare Representative,34,8,4,High-Risk Stagnation,0.875,High,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,24,2,4,High-Risk Stagnation,1,High,1,1.5,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Sales,Sales Executive,32,10,2,Promotion-Stalled,0,Low,0.7,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Executive,50,4,0,Fast-Track Performer,0.25,Medium,0.75,1,0.75,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Research & Development,Healthcare Representative,38,9,0,Fast-Track Performer,0.111111111,Medium,0.777777778,0.444444444,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Manufacturing Director,27,9,2,Promotion-Stalled,0,Low,0.777777778,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Director,32,7,0,Fast-Track Performer,1,High,1,0.857142857,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Executive,47,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,40,18,2,Promotion-Stalled,0.055555556,Medium,0.722222222,0.111111111,0.666666667,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Director,53,5,3,Stable Long-Term Contributor,0.2,Medium,0.2,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Executive,60,2,4,High-Risk Stagnation,1,High,1,0.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Manufacturing Director,27,9,0,Fast-Track Performer,0.111111111,Medium,0.777777778,0.444444444,0.777777778,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Representative,50,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,28,7,0,Fast-Track Performer,0.428571429,High,1,0.571428571,1,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Research & Development,Research Director,36,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.625,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Manufacturing Director,38,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Laboratory Technician,44,5,0,Fast-Track Performer,0.2,Medium,0.4,1,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,30,8,4,High-Risk Stagnation,0.875,High,0.875,0.25,0.875,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Representative,29,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,42,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Sales,Sales Executive,43,2,4,High-Risk Stagnation,1,High,1,2.5,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,34,5,4,High-Risk Stagnation,0.8,High,0.2,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,23,4,3,Stable Long-Term Contributor,0,Low,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Human Resources,Human Resources,39,8,3,Stable Long-Term Contributor,0.375,High,0.375,0.375,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Healthcare Representative,56,10,2,Promotion-Stalled,0.1,Medium,0.7,0.1,0.1,FALSE,No Action Needed,High Need,Low Stability,0,4,3
+Research & Development,Research Scientist,40,4,3,Stable Long-Term Contributor,0.5,High,0.5,0.5,0.75,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,27,7,2,Promotion-Stalled,0,Low,0.857142857,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Representative,29,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,53,2,4,High-Risk Stagnation,1,High,1,2,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,35,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,4
+Research & Development,Laboratory Technician,32,10,2,Promotion-Stalled,0.4,High,0.8,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Scientist,38,1,3,Stable Long-Term Contributor,0,Low,0,0,1,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Manufacturing Director,34,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,33,10,2,Promotion-Stalled,0.7,High,0.9,0.2,0.8,FALSE,No Action Needed,High Need,Stable,1,4,4
+Sales,Sales Executive,25,6,0,Fast-Track Performer,0.166666667,Medium,0.833333333,0.833333333,0.666666667,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Representative,45,8,2,Promotion-Stalled,0.375,High,0.875,0.375,0.125,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Research Scientist,23,2,3,Stable Long-Term Contributor,0,Low,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,47,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Sales,Sales Executive,34,6,0,Fast-Track Performer,0.166666667,Medium,0.833333333,0.833333333,0.666666667,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Manager,55,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Sales,Sales Executive,36,10,2,Promotion-Stalled,0,Low,0.7,0.1,0.9,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Research Scientist,52,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,26,2,4,High-Risk Stagnation,1,High,1,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Healthcare Representative,29,8,2,Promotion-Stalled,0.125,Medium,0.875,0.375,0.125,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Sales,Sales Executive,26,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Research & Development,Research Scientist,34,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Manufacturing Director,54,5,0,Fast-Track Performer,0.2,Medium,0.6,0.8,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,27,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Research Scientist,37,5,4,High-Risk Stagnation,0.8,High,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manufacturing Director,38,15,2,Promotion-Stalled,0.266666667,Medium,0.466666667,0.133333333,0.8,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Research Scientist,34,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Representative,35,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Laboratory Technician,30,2,3,Stable Long-Term Contributor,0,Low,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,40,8,2,Promotion-Stalled,0.375,High,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Executive,34,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Laboratory Technician,23,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Laboratory Technician,24,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Laboratory Technician,52,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Research Director,50,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,29,1,1,Early-Career Explorer,0,Low,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,2
+Research & Development,Research Director,33,13,2,Promotion-Stalled,0.230769231,Medium,0.692307692,0.230769231,0.538461538,FALSE,No Action Needed,High Need,Stable,0,3,3
+Sales,Sales Executive,33,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Manufacturing Director,36,9,2,Promotion-Stalled,0,Low,0.777777778,0.222222222,0.555555556,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Research Scientist,29,10,2,Promotion-Stalled,0,Low,0.7,0.3,0.7,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Research Scientist,35,2,4,High-Risk Stagnation,1,High,1,0,1,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Research & Development,Manufacturing Director,42,4,0,Fast-Track Performer,0,Low,0.75,1,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,28,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Human Resources,Human Resources,36,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Manufacturing Director,32,14,2,Promotion-Stalled,0.428571429,High,0.928571429,0.214285714,0.571428571,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Research & Development,Laboratory Technician,40,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Research & Development,Manufacturing Director,30,0,1,Early-Career Explorer,0,Low,0,4,1,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,45,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Manufacturing Director,42,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Healthcare Representative,38,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Research Scientist,34,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Executive,49,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,1,4,3
+Sales,Sales Executive,55,9,4,High-Risk Stagnation,0.777777778,High,0.777777778,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,1,4,3
+Research & Development,Research Director,43,4,3,Stable Long-Term Contributor,0.25,Medium,0.25,0.75,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Research & Development,Research Director,27,9,2,Promotion-Stalled,0,Low,0.888888889,0.333333333,0.888888889,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Manufacturing Director,35,8,2,Promotion-Stalled,0.125,Medium,0.625,0.375,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Executive,28,8,4,High-Risk Stagnation,0.875,High,0.875,0.25,0.625,FALSE,No Action Needed,High Need,Stable,0,2,2
+Human Resources,Human Resources,34,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Scientist,26,8,2,Promotion-Stalled,0.125,Medium,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,1,3,3
+Research & Development,Research Scientist,27,0,1,Early-Career Explorer,0,Low,0,6,1,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,44,5,3,Stable Long-Term Contributor,0.4,High,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,25,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Sales,Sales Executive,33,9,0,Fast-Track Performer,0,Low,0.888888889,0.555555556,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Research Scientist,35,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Sales,Sales Executive,36,18,2,Promotion-Stalled,0.222222222,Medium,0.777777778,0.055555556,0.611111111,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Sales Executive,32,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,30,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,53,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,45,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,32,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,52,9,2,Promotion-Stalled,0,Low,0.888888889,0.333333333,0,TRUE,Role Rotation,High Need,Low Stability,0,4,3
+Sales,Sales Executive,37,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Human Resources,Human Resources,28,5,0,Fast-Track Performer,0,Low,0.2,1.2,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Manufacturing Director,22,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,44,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Scientist,42,2,4,High-Risk Stagnation,1,High,0.5,1,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Human Resources,Human Resources,36,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Sales,Sales Executive,25,5,3,Stable Long-Term Contributor,0,Low,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manufacturing Director,35,17,2,Promotion-Stalled,0.294117647,Medium,0.823529412,0.117647059,0.882352941,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Research Scientist,35,10,2,Promotion-Stalled,0.7,High,0.2,0.3,0.8,FALSE,No Action Needed,High Need,Stable,1,2,4
+Research & Development,Laboratory Technician,32,3,3,Stable Long-Term Contributor,0,Low,0,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Executive,25,5,3,Stable Long-Term Contributor,0,Low,0.4,0.2,0.6,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,49,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,24,5,3,Stable Long-Term Contributor,0.6,High,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,32,10,2,Promotion-Stalled,0.5,High,0.8,0.3,0.3,FALSE,No Action Needed,High Need,Stable,0,2,2
+Sales,Sales Representative,38,2,4,High-Risk Stagnation,0.5,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Laboratory Technician,42,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.2,0.6,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Scientist,31,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Representative,29,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Sales,Sales Executive,53,2,4,High-Risk Stagnation,1,High,0,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Manufacturing Director,35,13,2,Promotion-Stalled,0.307692308,Medium,0.769230769,0.153846154,0.615384615,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Sales Representative,37,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Research & Development,Research Director,53,12,2,Promotion-Stalled,0.25,Medium,0.75,0,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Healthcare Representative,43,5,3,Stable Long-Term Contributor,0.4,High,0.4,0.4,0.4,TRUE,Training + Promotion Review,Adequate,Stable,0,4,4
+Sales,Sales Executive,47,7,4,High-Risk Stagnation,1,High,0.857142857,0.285714286,1,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,37,10,3,Stable Long-Term Contributor,0,Low,0,0.2,0.9,FALSE,No Action Needed,High Need,Stable,0,2,1
+Human Resources,Human Resources,39,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.8,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Human Resources,Human Resources,33,4,0,Fast-Track Performer,0,Low,0.75,1,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,32,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Research & Development,Laboratory Technician,29,4,0,Fast-Track Performer,0,Low,0.75,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Scientist,44,8,4,High-Risk Stagnation,0.875,High,0.875,0,0.125,FALSE,No Action Needed,High Need,Low Stability,0,1,2
+Sales,Sales Executive,28,4,3,Stable Long-Term Contributor,0,Low,0.5,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,58,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,4
+Research & Development,Manufacturing Director,43,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,1
+Sales,Sales Representative,20,2,3,Stable Long-Term Contributor,0,Low,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Research & Development,Research Scientist,21,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,4
+Research & Development,Healthcare Representative,36,16,2,Promotion-Stalled,0.25,Medium,0.5,0.125,0.6875,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Representative,47,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,22,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,3,2
+Research & Development,Laboratory Technician,41,7,3,Stable Long-Term Contributor,0.142857143,Medium,1,0.142857143,0,FALSE,No Action Needed,High Need,Low Stability,1,4,2
+Research & Development,Research Scientist,28,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,39,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Research & Development,Research Scientist,27,1,3,Stable Long-Term Contributor,0,Low,1,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Laboratory Technician,34,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,42,5,0,Fast-Track Performer,0,Low,0.8,1.2,0.6,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,33,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Healthcare Representative,58,6,3,Stable Long-Term Contributor,0,Low,0,0.5,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Representative,31,7,4,High-Risk Stagnation,0.714285714,High,1,0.285714286,0.285714286,FALSE,No Action Needed,High Need,Low Stability,0,3,2
+Research & Development,Healthcare Representative,35,10,2,Promotion-Stalled,0,Low,0.6,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Research Scientist,48,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Executive,31,9,2,Promotion-Stalled,0,Low,0.888888889,0.222222222,0,TRUE,Role Rotation,High Need,Low Stability,0,3,4
+Research & Development,Research Scientist,36,6,0,Fast-Track Performer,0,Low,0.333333333,1,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Research Director,38,15,2,Promotion-Stalled,0.333333333,High,0.8,0.2,0.733333333,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Laboratory Technician,32,3,3,Stable Long-Term Contributor,0,Low,0,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Representative,25,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,3
+Sales,Sales Executive,40,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,1
+Sales,Sales Executive,26,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Laboratory Technician,41,18,2,Promotion-Stalled,0.111111111,Medium,0.722222222,0.166666667,0.944444444,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Laboratory Technician,36,11,0,Fast-Track Performer,0.272727273,Medium,0.727272727,0.545454545,0.818181818,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Sales,Sales Representative,19,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,4
+Research & Development,Laboratory Technician,20,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Research & Development,Healthcare Representative,31,9,4,High-Risk Stagnation,0.888888889,High,0.777777778,0.222222222,0.555555556,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Research Scientist,40,1,3,Stable Long-Term Contributor,0,Low,1,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Manufacturing Director,32,8,4,High-Risk Stagnation,0.75,High,0.875,0.25,0.375,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,36,16,0,Fast-Track Performer,0.1875,Medium,0.4375,0.375,0.4375,FALSE,No Action Needed,Adequate,Stable,1,4,3
+Research & Development,Healthcare Representative,33,5,3,Stable Long-Term Contributor,0.2,Medium,0,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,37,14,2,Promotion-Stalled,0.785714286,High,0.071428571,0.142857143,0.5,FALSE,No Action Needed,High Need,Stable,1,3,1
+Research & Development,Laboratory Technician,45,9,0,Fast-Track Performer,0,Low,0.777777778,0.555555556,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Representative,29,3,0,Fast-Track Performer,0,Low,0.333333333,1.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Executive,35,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Manager,52,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.222222222,0.888888889,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Research Scientist,58,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,4
+Sales,Manager,53,17,2,Promotion-Stalled,0.882352941,High,0.764705882,0.176470588,0.117647059,TRUE,Training + Promotion Review,High Need,Low Stability,0,3,3
+Sales,Sales Executive,30,8,4,High-Risk Stagnation,0.875,High,0.5,0.25,0.875,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Sales,Sales Executive,38,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.2,0.6,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Executive,35,10,2,Promotion-Stalled,0,Low,0.9,0.2,0.8,TRUE,Role Rotation,High Need,Stable,0,4,4
+Sales,Sales Executive,39,8,2,Promotion-Stalled,0,Low,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,40,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,2
+Sales,Sales Executive,36,7,2,Promotion-Stalled,0,Low,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Scientist,31,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0,0.666666667,FALSE,No Action Needed,High Need,Stable,1,1,3
+Sales,Manager,33,10,2,Promotion-Stalled,0.6,High,0.8,0.2,0,TRUE,Training + Promotion Review,High Need,Low Stability,0,3,4
+Research & Development,Research Scientist,29,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Research & Development,Research Scientist,33,3,0,Fast-Track Performer,0,Low,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Laboratory Technician,45,5,3,Stable Long-Term Contributor,0,Low,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Director,50,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.2,0.6,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Healthcare Representative,33,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Research Director,41,18,2,Promotion-Stalled,0,Low,0.888888889,0.111111111,0.611111111,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Laboratory Technician,27,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Laboratory Technician,45,9,2,Promotion-Stalled,0,Low,0.888888889,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,47,9,3,Stable Long-Term Contributor,0,Low,0,0,0.777777778,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Research Scientist,30,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.2,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Research & Development,Manufacturing Director,50,12,2,Promotion-Stalled,0.083333333,Medium,0.916666667,0.166666667,0.416666667,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Research Scientist,38,2,3,Stable Long-Term Contributor,0,Low,0.5,0,1,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Manufacturing Director,46,8,2,Promotion-Stalled,0,Low,0.875,0.375,0.875,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Manufacturing Director,24,4,0,Fast-Track Performer,0.75,High,0.5,1.5,0.5,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,35,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Research & Development,Manufacturing Director,31,4,3,Stable Long-Term Contributor,0,Low,0.75,0.25,0.75,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,18,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Manufacturing Director,54,10,2,Promotion-Stalled,0,Low,0.7,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Healthcare Representative,35,16,2,Promotion-Stalled,0.625,High,0.625,0.1875,0.0625,TRUE,Training + Promotion Review,High Need,Low Stability,0,3,3
+Research & Development,Research Director,30,8,0,Fast-Track Performer,0.125,Medium,0.875,0.5,0.875,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,20,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Research & Development,Laboratory Technician,30,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,2,2
+Research & Development,Manufacturing Director,26,8,2,Promotion-Stalled,0.125,Medium,0.875,0.25,0.375,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,22,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Research & Development,Healthcare Representative,48,2,4,High-Risk Stagnation,1,High,1,0,1,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Healthcare Representative,48,15,2,Promotion-Stalled,0.266666667,Medium,0.733333333,0.2,0.533333333,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Manufacturing Director,41,2,0,Fast-Track Performer,1,High,1,3,0.5,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Manufacturing Director,27,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,35,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Manager,42,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,50,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Manufacturing Director,59,5,4,High-Risk Stagnation,0.8,High,0.6,0.8,0.6,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,37,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Research & Development,Healthcare Representative,55,8,4,High-Risk Stagnation,0.75,High,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Executive,38,1,1,Early-Career Explorer,0,Low,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Sales,Sales Executive,26,2,4,High-Risk Stagnation,1,High,1,3,1,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Sales,Sales Executive,44,12,4,High-Risk Stagnation,0.916666667,High,0.916666667,0.166666667,0.916666667,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Sales,Sales Executive,50,18,2,Promotion-Stalled,0,Low,0.388888889,0.166666667,0.722222222,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Laboratory Technician,36,17,2,Promotion-Stalled,0.882352941,High,0.764705882,0.058823529,0.823529412,FALSE,No Action Needed,High Need,Stable,1,1,3
+Sales,Sales Representative,33,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Manager,45,9,0,Fast-Track Performer,0.111111111,Medium,0.333333333,0.444444444,0.111111111,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Laboratory Technician,32,8,4,High-Risk Stagnation,0.875,High,0.875,0.25,0.875,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Sales,Sales Executive,34,15,2,Promotion-Stalled,0,Low,0.066666667,0.133333333,0.6,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Manager,59,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.166666667,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,2
+Human Resources,Human Resources,45,6,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,53,15,2,Promotion-Stalled,0.4,High,0.466666667,0.133333333,0.8,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,36,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Research & Development,Research Scientist,26,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Sales,Sales Representative,34,1,3,Stable Long-Term Contributor,0,Low,1,2,0,TRUE,Role Rotation,Adequate,Low Stability,0,3,3
+Sales,Sales Representative,28,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Research Scientist,38,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Research Director,50,8,4,High-Risk Stagnation,0.875,High,0.125,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Healthcare Representative,37,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Sales,Sales Executive,40,7,4,High-Risk Stagnation,1,High,1,0.428571429,0.714285714,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,26,5,0,Fast-Track Performer,0.2,Medium,0.6,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Director,46,2,4,High-Risk Stagnation,1,High,1,0,1,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Sales,Sales Executive,54,9,0,Fast-Track Performer,0.777777778,High,0.444444444,0.444444444,0,TRUE,Training + Promotion Review,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,56,5,0,Fast-Track Performer,0,Low,0.8,0.8,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,36,14,2,Promotion-Stalled,0.5,High,0.571428571,0.142857143,0.571428571,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Manager,55,9,2,Promotion-Stalled,0.666666667,High,0.777777778,0.333333333,0.222222222,FALSE,No Action Needed,High Need,Low Stability,0,1,3
+Sales,Sales Executive,43,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Sales,Sales Representative,20,2,3,Stable Long-Term Contributor,0,Low,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,4,4
+Research & Development,Laboratory Technician,21,1,1,Early-Career Explorer,1,High,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,3
+Research & Development,Research Scientist,46,16,2,Promotion-Stalled,0.0625,Medium,0.8125,0.125,0.4375,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,51,10,3,Stable Long-Term Contributor,0.2,Medium,0,0.2,0.7,FALSE,No Action Needed,High Need,Stable,1,3,1
+Research & Development,Healthcare Representative,28,10,2,Promotion-Stalled,0.1,Medium,0.7,0.2,0.9,FALSE,No Action Needed,High Need,Stable,1,1,2
+Research & Development,Laboratory Technician,26,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Manufacturing Director,30,6,3,Stable Long-Term Contributor,0,Low,0.333333333,0.166666667,0.333333333,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,41,10,2,Promotion-Stalled,0,Low,0.6,0.3,0.8,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Healthcare Representative,40,11,0,Fast-Track Performer,1,High,0.909090909,0.545454545,0.090909091,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Laboratory Technician,27,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,55,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,28,8,0,Fast-Track Performer,0.125,Medium,0.875,0.5,0.875,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,33,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Sales,Sales Executive,35,8,2,Promotion-Stalled,0.5,High,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,1,1,4
+Research & Development,Research Scientist,33,13,2,Promotion-Stalled,0.230769231,Medium,0.538461538,0.307692308,0.615384615,FALSE,No Action Needed,High Need,Stable,1,3,1
+Research & Development,Laboratory Technician,28,4,0,Fast-Track Performer,0.5,High,0.5,1.25,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Healthcare Representative,34,6,3,Stable Long-Term Contributor,0,Low,0.333333333,0.166666667,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,37,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Laboratory Technician,25,7,4,High-Risk Stagnation,0.714285714,High,1,0.428571429,0.857142857,FALSE,No Action Needed,Adequate,Stable,1,4,4
+Research & Development,Laboratory Technician,26,1,3,Stable Long-Term Contributor,0,Low,1,0,0,FALSE,No Action Needed,High Need,Low Stability,1,3,1
+Research & Development,Research Scientist,33,2,4,High-Risk Stagnation,1,High,1,0,1,FALSE,No Action Needed,High Need,Stable,1,2,1
+Research & Development,Laboratory Technician,28,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Sales,Sales Executive,50,0,1,Early-Career Explorer,0,Low,0,4,1,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Sales,Sales Executive,33,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,34,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Manager,48,5,3,Stable Long-Term Contributor,0.4,High,0.8,0.6,0.2,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Sales,Sales Executive,45,15,2,Promotion-Stalled,0.266666667,Medium,0.666666667,0.133333333,0.8,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Healthcare Representative,52,8,0,Fast-Track Performer,0.5,High,0.75,0.5,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Executive,38,8,2,Promotion-Stalled,0.25,Medium,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,3,3
+Research & Development,Research Scientist,29,7,2,Promotion-Stalled,0.142857143,Medium,0.714285714,0.142857143,1,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Manufacturing Director,28,9,2,Promotion-Stalled,0.111111111,Medium,0.777777778,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Manager,46,12,2,Promotion-Stalled,0.333333333,High,0.75,0.25,0.75,FALSE,No Action Needed,High Need,Stable,0,3,1
+Sales,Sales Executive,38,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Manufacturing Director,43,8,3,Stable Long-Term Contributor,0,Low,0.875,0.125,0.125,FALSE,No Action Needed,High Need,Low Stability,0,1,3
+Research & Development,Healthcare Representative,39,18,2,Promotion-Stalled,0.611111111,High,0.388888889,0.222222222,0.277777778,FALSE,No Action Needed,High Need,Low Stability,1,4,1
+Research & Development,Research Scientist,21,2,4,High-Risk Stagnation,1,High,1,3,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,39,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Manufacturing Director,36,11,2,Promotion-Stalled,0,Low,0.818181818,0,0.818181818,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Representative,31,2,4,High-Risk Stagnation,1,High,1,2,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,28,5,3,Stable Long-Term Contributor,0,Low,0.6,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Sales,Sales Executive,35,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Executive,49,9,2,Promotion-Stalled,0.222222222,Medium,0.888888889,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Manufacturing Director,34,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,29,7,3,Stable Long-Term Contributor,0.142857143,Medium,0.714285714,0.285714286,0.142857143,FALSE,No Action Needed,High Need,Low Stability,0,2,4
+Research & Development,Laboratory Technician,42,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Manufacturing Director,29,10,2,Promotion-Stalled,0.1,Medium,0.7,0.2,0.2,FALSE,No Action Needed,High Need,Low Stability,0,4,2
+Human Resources,Human Resources,38,7,4,High-Risk Stagnation,0.714285714,High,0.857142857,0.285714286,0,TRUE,Training + Promotion Review,High Need,Low Stability,0,3,3
+Research & Development,Research Scientist,28,3,3,Stable Long-Term Contributor,0,Low,0.333333333,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,18,0,3,Stable Long-Term Contributor,0,Low,0,0,1,FALSE,No Action Needed,High Need,Stable,1,3,3
+Sales,Sales Executive,33,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Laboratory Technician,41,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Laboratory Technician,31,2,4,High-Risk Stagnation,1,High,1,2.5,1,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Research & Development,Healthcare Representative,37,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.333333333,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Scientist,27,4,3,Stable Long-Term Contributor,0.5,High,0.5,0,0.5,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Sales,Sales Executive,34,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Human Resources,Human Resources,35,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Sales,Sales Executive,29,11,2,Promotion-Stalled,0.272727273,Medium,0.727272727,0.272727273,0.909090909,FALSE,No Action Needed,High Need,Stable,1,1,4
+Research & Development,Research Director,40,18,2,Promotion-Stalled,0.111111111,Medium,0.388888889,0.166666667,0.722222222,FALSE,No Action Needed,High Need,Stable,0,3,2
+Sales,Sales Executive,42,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.666666667,0.5,0.833333333,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,35,8,3,Stable Long-Term Contributor,0.125,Medium,0,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Laboratory Technician,24,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,28,1,1,Early-Career Explorer,0,Low,1,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Research & Development,Laboratory Technician,26,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,30,10,2,Promotion-Stalled,0.1,Medium,0.3,0.3,0.4,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Research Scientist,40,1,1,Early-Career Explorer,0,Low,1,3,0,TRUE,Role Rotation,Adequate,Low Stability,0,4,3
+Research & Development,Manufacturing Director,35,7,4,High-Risk Stagnation,0.857142857,High,1,0.285714286,0.571428571,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Healthcare Representative,34,13,2,Promotion-Stalled,0.307692308,Medium,0.692307692,0.230769231,0.692307692,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Laboratory Technician,35,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Sales,Sales Executive,43,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Representative,32,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Manager,56,5,4,High-Risk Stagnation,0.8,High,0.4,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,29,10,0,Fast-Track Performer,0,Low,0.8,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,19,1,1,Early-Career Explorer,0,Low,1,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Research Scientist,45,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,37,14,2,Promotion-Stalled,0.214285714,Medium,0.571428571,0.142857143,0.785714286,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,20,2,4,High-Risk Stagnation,0.5,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Scientist,44,6,0,Fast-Track Performer,0,Low,0.666666667,0.666666667,0.333333333,FALSE,No Action Needed,Adequate,Stable,1,3,3
+Research & Development,Manager,53,7,0,Fast-Track Performer,0.571428571,High,1,0.857142857,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,29,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,22,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,1,4,3
+Research & Development,Research Scientist,44,0,1,Early-Career Explorer,0,Low,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Human Resources,Human Resources,33,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,41,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Sales,Sales Executive,30,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Executive,40,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Manager,50,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,28,6,3,Stable Long-Term Contributor,0.5,High,0.833333333,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Director,46,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,35,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Laboratory Technician,24,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,4
+Sales,Sales Executive,33,10,2,Promotion-Stalled,0,Low,0.7,0.3,0.1,FALSE,No Action Needed,High Need,Low Stability,0,3,2
+Research & Development,Laboratory Technician,36,7,0,Fast-Track Performer,0.142857143,Medium,1,0.571428571,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,30,10,4,High-Risk Stagnation,0.8,High,0.7,0.4,0.9,TRUE,Training + Promotion Review,Adequate,Stable,0,3,3
+Sales,Sales Representative,20,2,4,High-Risk Stagnation,1,High,0.5,1,1,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Manufacturing Director,46,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.5,0.5,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Human Resources,Human Resources,42,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,60,11,2,Promotion-Stalled,0.090909091,Medium,0.636363636,0.272727273,0.818181818,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Laboratory Technician,32,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Scientist,32,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Manufacturing Director,36,7,4,High-Risk Stagnation,1,High,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,33,14,0,Fast-Track Performer,0.285714286,Medium,0.714285714,0.357142857,0.714285714,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,40,5,3,Stable Long-Term Contributor,0.2,Medium,0.2,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,25,4,0,Fast-Track Performer,0.25,Medium,0.75,1,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Research Scientist,30,11,2,Promotion-Stalled,0.454545455,High,0.818181818,0.181818182,0.636363636,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Research Director,42,1,1,Early-Career Explorer,0,Low,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Sales,Sales Executive,35,13,0,Fast-Track Performer,0.307692308,Medium,0.153846154,0.461538462,0.923076923,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,27,9,4,High-Risk Stagnation,0.666666667,High,0.777777778,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Manufacturing Director,54,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,44,10,0,Fast-Track Performer,0.7,High,0.5,0.5,0.7,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Scientist,19,1,3,Stable Long-Term Contributor,0,Low,1,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Research & Development,Research Scientist,29,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Research Director,54,10,2,Promotion-Stalled,0,Low,0.9,0.2,0.9,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Healthcare Representative,31,6,3,Stable Long-Term Contributor,0,Low,0.833333333,0.333333333,0.166666667,FALSE,No Action Needed,High Need,Low Stability,0,1,3
+Research & Development,Healthcare Representative,31,10,2,Promotion-Stalled,0.1,Medium,0.9,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,59,6,3,Stable Long-Term Contributor,0,Low,0.166666667,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Director,43,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Manager,49,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Research & Development,Research Scientist,36,11,2,Promotion-Stalled,0,Low,0.909090909,0.181818182,0.636363636,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,48,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Research Scientist,27,5,3,Stable Long-Term Contributor,0,Low,0.6,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Healthcare Representative,29,6,3,Stable Long-Term Contributor,0.166666667,Medium,0,0.333333333,0,FALSE,No Action Needed,High Need,Low Stability,0,4,3
+Research & Development,Research Director,48,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Director,29,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,TRUE,Role Rotation,High Need,Stable,0,4,4
+Research & Development,Research Scientist,34,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Sales,Sales Executive,33,9,2,Promotion-Stalled,0,Low,0.888888889,0.333333333,0.888888889,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Research Scientist,19,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,23,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,25,1,1,Early-Career Explorer,1,High,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Research & Development,Research Scientist,26,8,3,Stable Long-Term Contributor,0.25,Medium,0.625,0.25,0.25,FALSE,No Action Needed,High Need,Low Stability,0,4,3
+Research & Development,Laboratory Technician,21,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Manager,46,11,2,Promotion-Stalled,0,Low,0.363636364,0.181818182,0.727272727,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Sales Executive,34,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manufacturing Director,59,9,0,Fast-Track Performer,0.555555556,High,0.777777778,0.666666667,0.444444444,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,34,11,2,Promotion-Stalled,0.454545455,High,0.727272727,0.181818182,0.909090909,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,28,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Human Resources,Human Resources,34,10,0,Fast-Track Performer,0.1,Medium,0.9,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Scientist,35,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,42,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Research & Development,Manufacturing Director,36,16,2,Promotion-Stalled,0.3125,Medium,0.875,0.125,0.75,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Healthcare Representative,44,10,2,Promotion-Stalled,0,Low,0.7,0.2,0.5,FALSE,No Action Needed,High Need,Stable,1,4,1
+Research & Development,Laboratory Technician,28,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,51,7,0,Fast-Track Performer,1,High,0,0.857142857,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Manufacturing Director,30,8,2,Promotion-Stalled,0.125,Medium,0.5,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,29,7,4,High-Risk Stagnation,1,High,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,1,3,2
+Research & Development,Research Scientist,28,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,25,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,32,10,0,Fast-Track Performer,0,Low,0.7,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Manager,45,0,1,Early-Career Explorer,0,Low,0,4,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,58,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Laboratory Technician,32,10,2,Promotion-Stalled,0.1,Medium,0.4,0.3,0.1,FALSE,No Action Needed,High Need,Low Stability,1,3,4
+Research & Development,Research Scientist,39,5,3,Stable Long-Term Contributor,0,Low,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Laboratory Technician,30,9,0,Fast-Track Performer,0.666666667,High,0.222222222,0.666666667,0.777777778,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Healthcare Representative,36,7,2,Promotion-Stalled,0.142857143,Medium,1,0,1,TRUE,Role Rotation,High Need,Stable,0,3,4
+Human Resources,Human Resources,46,7,4,High-Risk Stagnation,0.714285714,High,0.857142857,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,28,9,0,Fast-Track Performer,0.777777778,High,0.888888889,0.666666667,0.555555556,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Research Director,50,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,40,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,4
+Sales,Sales Executive,52,8,4,High-Risk Stagnation,0.875,High,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,1,2,2
+Research & Development,Manager,30,9,3,Stable Long-Term Contributor,0,Low,0.111111111,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Manufacturing Director,39,8,0,Fast-Track Performer,0.125,Medium,0.875,0.75,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,31,10,0,Fast-Track Performer,0.9,High,0.8,0.5,0.6,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Representative,31,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,2,4
+Research & Development,Laboratory Technician,44,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Human Resources,Manager,56,7,4,High-Risk Stagnation,1,High,0.428571429,0.571428571,1,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,40,4,3,Stable Long-Term Contributor,0,Low,0.5,0,0,FALSE,No Action Needed,High Need,Low Stability,0,3,3
+Research & Development,Healthcare Representative,34,9,2,Promotion-Stalled,0.111111111,Medium,0.777777778,0,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Research Scientist,40,9,4,High-Risk Stagnation,0.888888889,High,0.888888889,0.444444444,0.888888889,TRUE,Training + Promotion Review,Adequate,Stable,0,4,3
+Sales,Sales Executive,41,9,3,Stable Long-Term Contributor,0.111111111,Medium,0.333333333,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,35,9,2,Promotion-Stalled,0.111111111,Medium,0.666666667,0.333333333,0.111111111,FALSE,No Action Needed,High Need,Low Stability,0,3,3
+Sales,Sales Executive,38,7,2,Promotion-Stalled,0.142857143,Medium,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Sales,Sales Executive,34,10,0,Fast-Track Performer,0.9,High,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,25,3,0,Fast-Track Performer,0.333333333,High,0.666666667,2,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,58,10,2,Promotion-Stalled,0.5,High,0.9,0,0.9,FALSE,No Action Needed,High Need,Stable,1,1,3
+Research & Development,Laboratory Technician,40,4,3,Stable Long-Term Contributor,0,Low,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,36,15,2,Promotion-Stalled,0.4,High,0.466666667,0.133333333,0.866666667,FALSE,No Action Needed,High Need,Stable,0,1,1
+Research & Development,Manufacturing Director,48,10,2,Promotion-Stalled,0,Low,0.9,0.2,0.8,TRUE,Role Rotation,High Need,Stable,0,4,4
+Sales,Sales Representative,27,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Manufacturing Director,51,5,3,Stable Long-Term Contributor,0,Low,0.4,0.2,0.6,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,18,0,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,35,9,2,Promotion-Stalled,0,Low,0.777777778,0,0,FALSE,No Action Needed,High Need,Low Stability,0,4,4
+Sales,Sales Executive,27,6,3,Stable Long-Term Contributor,0,Low,0.333333333,0.5,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Scientist,34,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Research & Development,Healthcare Representative,40,12,2,Promotion-Stalled,0.916666667,High,0.916666667,0,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Laboratory Technician,34,8,4,High-Risk Stagnation,0.875,High,0.875,0.125,0.875,FALSE,No Action Needed,High Need,Stable,0,3,2
+Sales,Sales Representative,31,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,3
+Sales,Sales Executive,35,4,4,High-Risk Stagnation,0.75,High,0.5,0,0.5,FALSE,No Action Needed,High Need,Stable,1,3,4
+Research & Development,Research Scientist,38,4,3,Stable Long-Term Contributor,0,Low,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,34,14,2,Promotion-Stalled,0.285714286,Medium,0.785714286,0.142857143,0.785714286,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Executive,28,5,3,Stable Long-Term Contributor,0,Low,0.6,0,0.8,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Manufacturing Director,31,10,2,Promotion-Stalled,0.6,High,0.2,0.3,0.7,FALSE,No Action Needed,High Need,Stable,1,3,4
+Sales,Sales Executive,39,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,51,4,0,Fast-Track Performer,0.75,High,0.5,1.25,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,41,6,0,Fast-Track Performer,0.5,High,0.333333333,0.666666667,0.5,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,37,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.666666667,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,3,3
+Sales,Sales Executive,33,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,32,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Healthcare Representative,39,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0.333333333,0.833333333,FALSE,No Action Needed,High Need,Stable,0,3,3
+Sales,Sales Executive,25,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,52,5,3,Stable Long-Term Contributor,0,Low,0.6,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Executive,27,6,4,High-Risk Stagnation,0.666666667,High,0.333333333,0.5,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,27,8,4,High-Risk Stagnation,0.875,High,0.25,0.25,0.875,FALSE,No Action Needed,High Need,Stable,1,3,4
+Research & Development,Research Scientist,26,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Laboratory Technician,52,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,37,3,0,Fast-Track Performer,0,Low,0.666666667,2,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,35,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Laboratory Technician,25,3,3,Stable Long-Term Contributor,0,Low,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,26,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Human Resources,Human Resources,29,10,2,Promotion-Stalled,0,Low,0.9,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Laboratory Technician,49,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Healthcare Representative,29,8,4,High-Risk Stagnation,0.875,High,0.875,0.125,0.875,FALSE,No Action Needed,High Need,Stable,1,4,3
+Research & Development,Research Director,58,9,2,Promotion-Stalled,0.111111111,Medium,0.888888889,0.333333333,0.555555556,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Director,55,7,0,Fast-Track Performer,0,Low,1,0.571428571,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Sales,Sales Executive,36,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.2,FALSE,No Action Needed,Adequate,Low Stability,0,2,1
+Sales,Sales Representative,31,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,2
+Sales,Sales Executive,30,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Director,31,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,1
+Research & Development,Research Scientist,34,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,31,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Research & Development,Laboratory Technician,27,5,3,Stable Long-Term Contributor,0.2,Medium,0,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,36,10,2,Promotion-Stalled,0.1,Medium,0.4,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,36,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,47,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Representative,25,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Laboratory Technician,37,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.333333333,0.5,TRUE,Role Rotation,High Need,Stable,0,3,3
+Research & Development,Research Scientist,56,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Sales,Sales Executive,24,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Executive,32,4,3,Stable Long-Term Contributor,0,Low,0.75,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,34,5,3,Stable Long-Term Contributor,0,Low,0.8,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,41,4,0,Fast-Track Performer,0,Low,0.5,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,40,8,2,Promotion-Stalled,0,Low,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,3,3
+Sales,Sales Executive,31,13,0,Fast-Track Performer,0.692307692,High,0.538461538,0.384615385,0.692307692,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,46,7,2,Promotion-Stalled,0.571428571,High,1,0.142857143,0.428571429,FALSE,No Action Needed,High Need,Stable,1,4,1
+Research & Development,Laboratory Technician,39,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Research & Development,Manufacturing Director,31,10,2,Promotion-Stalled,0.4,High,0.8,0.2,0.7,FALSE,No Action Needed,High Need,Stable,1,2,3
+Research & Development,Healthcare Representative,45,7,2,Promotion-Stalled,0,Low,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,2
+Human Resources,Human Resources,31,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,31,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,4,2
+Research & Development,Manufacturing Director,45,3,0,Fast-Track Performer,0.333333333,High,0.333333333,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,48,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Human Resources,Human Resources,34,2,4,High-Risk Stagnation,1,High,1,0,1,FALSE,No Action Needed,High Need,Stable,1,3,1
+Research & Development,Research Director,40,9,0,Fast-Track Performer,0.444444444,High,0.888888889,0.555555556,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,28,5,0,Fast-Track Performer,0.2,Medium,0.8,0.8,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,44,5,0,Fast-Track Performer,0,Low,0.4,1,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Director,53,9,4,High-Risk Stagnation,0.888888889,High,0.888888889,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Healthcare Representative,49,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Research Scientist,40,3,3,Stable Long-Term Contributor,0.333333333,High,0.333333333,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,44,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,33,4,3,Stable Long-Term Contributor,0,Low,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,34,13,2,Promotion-Stalled,0.230769231,Medium,0.692307692,0.153846154,0.923076923,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Executive,30,2,4,High-Risk Stagnation,1,High,0.5,1,1,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,42,12,2,Promotion-Stalled,0.416666667,High,0.75,0.25,0.666666667,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,44,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Research & Development,Research Scientist,30,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,57,12,2,Promotion-Stalled,0.166666667,Medium,0.75,0.166666667,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Healthcare Representative,49,8,2,Promotion-Stalled,0,Low,0.875,0.375,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Director,34,14,2,Promotion-Stalled,0.428571429,High,0.571428571,0.214285714,0.642857143,FALSE,No Action Needed,High Need,Stable,0,1,2
+Sales,Sales Representative,28,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Sales,Sales Executive,29,5,0,Fast-Track Performer,0,Low,0.6,0.8,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Sales,Sales Executive,34,15,2,Promotion-Stalled,0.666666667,High,0.6,0.133333333,0.666666667,FALSE,No Action Needed,High Need,Stable,1,2,1
+Sales,Sales Representative,35,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,24,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Sales,Sales Representative,24,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Manufacturing Director,44,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Sales Executive,29,10,2,Promotion-Stalled,0,Low,0.7,0.3,0.4,FALSE,No Action Needed,High Need,Stable,0,3,3
+Human Resources,Human Resources,30,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,55,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,33,5,0,Fast-Track Performer,0,Low,0.8,1,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Sales,Sales Executive,47,5,0,Fast-Track Performer,0.2,Medium,0.8,0.8,0.4,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Laboratory Technician,28,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,1,3
+Research & Development,Research Scientist,28,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Sales,Sales Executive,28,4,0,Fast-Track Performer,0.25,Medium,0.5,1.25,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,49,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,29,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Manufacturing Director,28,8,2,Promotion-Stalled,0.125,Medium,0.75,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Healthcare Representative,33,0,1,Early-Career Explorer,0,Low,0,6,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Manager,32,5,0,Fast-Track Performer,0,Low,0.4,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Manager,54,14,2,Promotion-Stalled,0.071428571,Medium,0.642857143,0.142857143,0.857142857,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Research Scientist,29,9,2,Promotion-Stalled,0,Low,0.777777778,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,1,1,1
+Research & Development,Manufacturing Director,39,2,4,High-Risk Stagnation,1,High,0,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Manager,46,13,2,Promotion-Stalled,0.384615385,High,0.923076923,0.153846154,0.076923077,FALSE,No Action Needed,High Need,Low Stability,0,2,3
+Research & Development,Healthcare Representative,35,11,2,Promotion-Stalled,0.272727273,Medium,0.727272727,0.272727273,0.272727273,FALSE,No Action Needed,High Need,Low Stability,0,2,4
+Research & Development,Laboratory Technician,23,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Laboratory Technician,40,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Sales,Sales Executive,34,10,4,High-Risk Stagnation,0.8,High,0.9,0.3,0.6,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Research & Development,Research Scientist,31,7,4,High-Risk Stagnation,1,High,0.285714286,0.285714286,1,FALSE,No Action Needed,High Need,Stable,1,3,4
+Sales,Sales Representative,34,11,2,Promotion-Stalled,0.454545455,High,0.909090909,0.363636364,0.636363636,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,42,1,1,Early-Career Explorer,0,Low,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Research Scientist,37,10,2,Promotion-Stalled,0.3,Medium,0.8,0.2,0.7,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Healthcare Representative,29,7,2,Promotion-Stalled,0,Low,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manufacturing Director,33,5,3,Stable Long-Term Contributor,0,Low,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,45,5,3,Stable Long-Term Contributor,0,Low,0.8,0.6,0.6,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Sales,Sales Executive,40,8,0,Fast-Track Performer,0.875,High,0.5,0.625,0.125,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Research & Development,Laboratory Technician,33,15,2,Promotion-Stalled,0.333333333,High,0.933333333,0.2,0.466666667,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Laboratory Technician,24,1,1,Early-Career Explorer,0,Low,1,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Healthcare Representative,40,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Healthcare Representative,45,10,0,Fast-Track Performer,0.7,High,0.8,0.4,0.7,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Sales,Sales Representative,35,5,0,Fast-Track Performer,0.8,High,0.6,1,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,32,7,3,Stable Long-Term Contributor,0.285714286,Medium,0.142857143,0.285714286,0.714285714,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Sales Representative,36,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Sales,Sales Executive,48,8,4,High-Risk Stagnation,0.875,High,0.875,0.25,0.875,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Research & Development,Research Scientist,29,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Sales,Sales Executive,33,2,4,High-Risk Stagnation,1,High,1,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Sales,Sales Executive,30,10,0,Fast-Track Performer,0.6,High,0.8,0.4,0.7,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Human Resources,Human Resources,38,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.5,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Laboratory Technician,35,3,3,Stable Long-Term Contributor,0.333333333,High,0,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,30,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Laboratory Technician,35,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Research & Development,Manufacturing Director,38,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Research & Development,Research Scientist,32,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.5,0.333333333,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,48,8,4,High-Risk Stagnation,0.875,High,0.25,0.375,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Research Scientist,34,1,1,Early-Career Explorer,0,Low,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Research & Development,Research Scientist,34,2,4,High-Risk Stagnation,1,High,1,1.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,26,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Sales,Sales Executive,38,9,4,High-Risk Stagnation,0.777777778,High,0.888888889,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Executive,38,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,36,1,1,Early-Career Explorer,0,Low,0,5,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Laboratory Technician,29,10,2,Promotion-Stalled,0.1,Medium,0.9,0.3,0.5,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Healthcare Representative,35,5,0,Fast-Track Performer,0,Low,0.4,0.8,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,39,7,4,High-Risk Stagnation,1,High,0.857142857,0.428571429,0.857142857,TRUE,Training + Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,29,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.666666667,0,0.5,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Manager,50,1,1,Early-Career Explorer,0,Low,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,3
+Research & Development,Research Scientist,23,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,36,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Manager,42,1,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,35,10,2,Promotion-Stalled,0.6,High,0.9,0.3,0.8,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Healthcare Representative,34,8,4,High-Risk Stagnation,0.875,High,0.25,0.375,0.875,TRUE,Training + Promotion Review,Adequate,Stable,0,3,4
+Sales,Sales Executive,40,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,43,6,3,Stable Long-Term Contributor,0,Low,0.666666667,0,0.333333333,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,35,1,1,Early-Career Explorer,0,Low,0,5,1,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Laboratory Technician,28,1,1,Early-Career Explorer,0,Low,1,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,3
+Research & Development,Research Scientist,22,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Scientist,32,3,3,Stable Long-Term Contributor,0,Low,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Research & Development,Research Scientist,30,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.666666667,0.5,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Research & Development,Laboratory Technician,45,10,2,Promotion-Stalled,0.1,Medium,0.7,0.3,0.4,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,45,10,2,Promotion-Stalled,0.4,High,0.7,0.2,0.5,FALSE,No Action Needed,High Need,Stable,0,1,1
+Sales,Sales Executive,31,5,3,Stable Long-Term Contributor,0,Low,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manufacturing Director,36,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.333333333,TRUE,Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,34,9,4,High-Risk Stagnation,0.777777778,High,0.777777778,0.333333333,0.222222222,TRUE,Training + Promotion Review,High Need,Low Stability,0,4,3
+Research & Development,Laboratory Technician,49,9,2,Promotion-Stalled,0.111111111,Medium,0.666666667,0.333333333,0.444444444,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Manufacturing Director,39,7,4,High-Risk Stagnation,1,High,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Laboratory Technician,27,7,2,Promotion-Stalled,0,Low,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,35,16,2,Promotion-Stalled,0.0625,Medium,0.9375,0.125,0.625,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Manufacturing Director,28,5,0,Fast-Track Performer,0,Low,0.6,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Research & Development,Research Scientist,21,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Representative,18,0,3,Stable Long-Term Contributor,0,Low,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,4,2
+Human Resources,Manager,47,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,39,10,2,Promotion-Stalled,0,Medium,0.8,0.3,0.7,TRUE,Role Rotation,High Need,Stable,0,3,3
+Research & Development,Manufacturing Director,40,18,2,Promotion-Stalled,0.777777778,High,0.833333333,0.111111111,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Healthcare Representative,35,14,0,Fast-Track Performer,0.142857143,Medium,0.785714286,0.357142857,0.642857143,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,37,4,3,Stable Long-Term Contributor,0,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Manufacturing Director,39,9,2,Promotion-Stalled,0.333333333,High,0.222222222,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Manufacturing Director,45,10,2,Promotion-Stalled,0.3,Medium,0.7,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Manufacturing Director,38,5,0,Fast-Track Performer,0,Medium,0.8,1.2,0.4,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Sales,Sales Executive,35,13,2,Promotion-Stalled,0.461538462,High,0.923076923,0.230769231,0,FALSE,No Action Needed,High Need,Low Stability,1,1,4
+Research & Development,Research Scientist,37,8,4,High-Risk Stagnation,0.875,High,0.5,0.25,0.875,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Manufacturing Director,40,4,4,High-Risk Stagnation,0.75,High,0.5,0.5,0.75,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Human Resources,Human Resources,44,10,2,Promotion-Stalled,0,Medium,0.7,0.3,0.2,FALSE,No Action Needed,High Need,Low Stability,0,4,1
+Research & Development,Manager,48,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Sales,Sales Executive,35,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Research & Development,Research Scientist,24,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.5,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Scientist,27,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,0,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,2
+Research & Development,Research Scientist,27,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0,0.5,FALSE,No Action Needed,High Need,Stable,0,4,4
+Research & Development,Laboratory Technician,40,4,3,Stable Long-Term Contributor,0,Medium,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Sales,Sales Executive,29,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,36,3,0,Fast-Track Performer,0,Medium,0.666666667,2,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Manufacturing Director,25,7,0,Fast-Track Performer,0,Medium,1,0.857142857,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Manufacturing Director,39,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Research Director,49,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Research Director,50,14,2,Promotion-Stalled,0.071428571,Medium,0.785714286,0.214285714,0.785714286,FALSE,No Action Needed,High Need,Stable,0,1,4
+Sales,Sales Representative,20,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,34,11,2,Promotion-Stalled,0.636363636,High,0.727272727,0.181818182,0.818181818,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,36,4,0,Fast-Track Performer,0.25,Medium,0.75,1,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Research & Development,Healthcare Representative,49,15,2,Promotion-Stalled,0.133333333,Medium,0.733333333,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,3,3
+Research & Development,Manufacturing Director,36,3,0,Fast-Track Performer,0.333333333,High,0.666666667,2,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,36,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manager,54,10,0,Fast-Track Performer,0.4,High,0.8,0.6,0.7,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Research Director,43,14,2,Promotion-Stalled,0.428571429,High,0.714285714,0.214285714,0.785714286,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Sales,Sales Executive,35,11,2,Promotion-Stalled,0.545454545,High,0.818181818,0.181818182,0.636363636,FALSE,No Action Needed,High Need,Stable,1,4,4
+Research & Development,Research Scientist,38,13,2,Promotion-Stalled,0.153846154,Medium,0.846153846,0.307692308,0.692307692,TRUE,Role Rotation,High Need,Stable,0,4,4
+Sales,Sales Executive,29,10,3,Stable Long-Term Contributor,0,Medium,0,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,2,1
+Sales,Sales Executive,33,6,0,Fast-Track Performer,0,Medium,0.333333333,0.833333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,32,9,0,Fast-Track Performer,0.111111111,Medium,0.555555556,0.444444444,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Sales Executive,31,10,3,Stable Long-Term Contributor,0,Medium,0,0.2,0.2,FALSE,No Action Needed,High Need,Low Stability,0,4,1
+Research & Development,Laboratory Technician,49,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,38,4,4,High-Risk Stagnation,0.75,High,0.75,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Sales,Manager,47,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Manager,49,8,3,Stable Long-Term Contributor,0,Medium,0.875,0.25,0,TRUE,Role Rotation,High Need,Low Stability,0,3,3
+Sales,Sales Executive,41,2,3,Stable Long-Term Contributor,0,Medium,0,1,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,20,2,3,Stable Long-Term Contributor,0,Medium,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,33,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.833333333,0.333333333,0.333333333,TRUE,Role Rotation,High Need,Stable,0,4,3
+Research & Development,Healthcare Representative,36,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Human Resources,Human Resources,44,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,3
+Research & Development,Laboratory Technician,23,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Research & Development,Laboratory Technician,38,0,1,Early-Career Explorer,0,Medium,0,5,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,53,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Representative,48,9,4,High-Risk Stagnation,0.777777778,High,0.777777778,0.333333333,0.777777778,FALSE,No Action Needed,High Need,Stable,1,3,4
+Research & Development,Laboratory Technician,32,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,4
+Research & Development,Laboratory Technician,26,7,0,Fast-Track Performer,0.714285714,High,1,0.714285714,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,55,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.25,0.5,FALSE,No Action Needed,High Need,Stable,0,2,1
+Research & Development,Laboratory Technician,34,15,2,Promotion-Stalled,0.266666667,Medium,0.666666667,0.2,0.866666667,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Healthcare Representative,60,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Laboratory Technician,33,14,0,Fast-Track Performer,0.142857143,Medium,0.785714286,0.428571429,0.928571429,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Sales,Sales Executive,37,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.5,0.333333333,0.5,FALSE,No Action Needed,High Need,Stable,0,4,3
+Research & Development,Research Scientist,34,10,4,High-Risk Stagnation,0.8,High,0.9,0.3,0.7,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Sales Representative,23,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,1,4,3
+Research & Development,Healthcare Representative,44,8,4,High-Risk Stagnation,0.75,High,0.875,0.25,0.875,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Research & Development,Research Scientist,35,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Sales,Sales Executive,43,10,4,High-Risk Stagnation,0.8,High,0.9,0.3,0.8,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Research & Development,Research Scientist,24,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,3,3
+Sales,Sales Executive,41,10,4,High-Risk Stagnation,0.8,High,0.8,0.3,0.7,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Research & Development,Laboratory Technician,29,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Representative,36,13,2,Promotion-Stalled,0.461538462,High,0.538461538,0.153846154,0.538461538,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Human Resources,Human Resources,24,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,4
+Research & Development,Laboratory Technician,26,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,32,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Laboratory Technician,31,5,3,Stable Long-Term Contributor,0,Medium,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Human Resources,Human Resources,41,3,0,Fast-Track Performer,0.333333333,High,0.666666667,1.333333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Manufacturing Director,40,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,2
+Research & Development,Laboratory Technician,24,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.333333333,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,1,2
+Research & Development,Healthcare Representative,46,10,2,Promotion-Stalled,0,Medium,0.7,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Manufacturing Director,35,7,2,Promotion-Stalled,0,Medium,1,0.428571429,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,30,10,3,Stable Long-Term Contributor,0,Medium,0,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,4,2
+Sales,Sales Executive,47,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Sales,Sales Executive,46,10,0,Fast-Track Performer,0,Medium,0.6,0.5,0.3,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Executive,36,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,1,2
+Sales,Sales Executive,32,0,3,Stable Long-Term Contributor,0,Medium,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,2,1
+Research & Development,Laboratory Technician,23,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Manufacturing Director,31,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0.8,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,39,9,2,Promotion-Stalled,0.555555556,High,0.888888889,0.222222222,0.888888889,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Sales,Sales Executive,32,4,3,Stable Long-Term Contributor,0,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Human Resources,Human Resources,45,5,3,Stable Long-Term Contributor,0,Medium,0,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,30,9,2,Promotion-Stalled,0,Medium,0.777777778,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,1,4
+Human Resources,Human Resources,24,2,4,High-Risk Stagnation,1,High,1,1,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Human Resources,Human Resources,30,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0,0.5,FALSE,No Action Needed,High Need,Stable,1,4,3
+Sales,Sales Executive,31,5,3,Stable Long-Term Contributor,0,Medium,0.4,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Scientist,27,6,0,Fast-Track Performer,0.166666667,Medium,0.333333333,0.833333333,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Representative,29,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,2,2
+Research & Development,Healthcare Representative,29,3,0,Fast-Track Performer,0,Medium,0.666666667,1.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Executive,30,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,1,3
+Research & Development,Research Scientist,34,5,3,Stable Long-Term Contributor,0.2,Medium,0,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Executive,33,11,2,Promotion-Stalled,0.090909091,Medium,0.636363636,0.181818182,0.636363636,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Sales Executive,49,5,3,Stable Long-Term Contributor,0,Medium,0.2,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Executive,33,0,3,Stable Long-Term Contributor,0,Medium,0,2,1,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Laboratory Technician,38,6,0,Fast-Track Performer,0,Medium,0.166666667,0.666666667,0.833333333,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Executive,31,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,1
+Research & Development,Research Scientist,29,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,4
+Research & Development,Healthcare Representative,30,7,3,Stable Long-Term Contributor,0.142857143,Medium,0,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,32,7,2,Promotion-Stalled,0,Medium,1,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Healthcare Representative,38,1,1,Early-Career Explorer,1,High,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Research Scientist,43,1,1,Early-Career Explorer,0,Medium,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,3,3
+Research & Development,Laboratory Technician,42,5,0,Fast-Track Performer,0,Medium,0.6,1.2,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Director,55,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,3
+Research & Development,Research Scientist,33,9,2,Promotion-Stalled,0.111111111,Medium,0.888888889,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,41,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Executive,34,15,2,Promotion-Stalled,0,Medium,0.933333333,0.2,0.466666667,TRUE,Role Rotation,High Need,Stable,0,3,4
+Research & Development,Manufacturing Director,53,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Human Resources,Human Resources,43,9,0,Fast-Track Performer,0.111111111,Medium,0.777777778,0.555555556,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,34,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Sales,Sales Representative,21,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,2
+Research & Development,Laboratory Technician,38,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.6,0.8,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,22,1,1,Early-Career Explorer,0,Medium,0,6,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,3
+Sales,Sales Executive,31,12,2,Promotion-Stalled,0.416666667,High,0.583333333,0.25,0.583333333,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Manager,51,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Executive,37,5,3,Stable Long-Term Contributor,0,Medium,0.4,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Director,46,2,4,High-Risk Stagnation,1,High,0.5,1.5,1,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,36,12,2,Promotion-Stalled,0.416666667,High,0.666666667,0.083333333,0.583333333,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,44,5,3,Stable Long-Term Contributor,0.4,High,0.6,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Human Resources,Human Resources,37,10,0,Fast-Track Performer,0.4,High,0,0.4,0.7,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Executive,35,10,2,Promotion-Stalled,0.7,High,0.7,0.2,0.7,FALSE,No Action Needed,High Need,Stable,1,4,3
+Research & Development,Research Scientist,33,10,2,Promotion-Stalled,0.7,High,0.8,0.1,0.6,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,28,5,0,Fast-Track Performer,0,Medium,0.6,1.2,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Director,39,4,3,Stable Long-Term Contributor,0.5,High,0.75,0.75,0.5,TRUE,Promotion Review,Adequate,Stable,0,3,3
+Sales,Sales Executive,46,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Laboratory Technician,40,4,0,Fast-Track Performer,0,Medium,0.75,1.25,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Healthcare Representative,42,0,3,Stable Long-Term Contributor,0,Medium,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Manufacturing Director,35,7,0,Fast-Track Performer,0.142857143,Medium,1,0.857142857,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Human Resources,Human Resources,38,11,2,Promotion-Stalled,0.272727273,Medium,0.909090909,0.272727273,0.727272727,FALSE,No Action Needed,High Need,Stable,0,2,1
+Research & Development,Laboratory Technician,34,7,3,Stable Long-Term Contributor,0,Medium,0.142857143,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Research & Development,Manufacturing Director,37,10,0,Fast-Track Performer,0,Medium,0.3,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,1,4
+Sales,Sales Executive,39,2,0,Fast-Track Performer,1,High,0.5,3,1,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,43,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Healthcare Representative,41,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Manufacturing Director,30,7,3,Stable Long-Term Contributor,0,Medium,1,0.428571429,0.285714286,FALSE,No Action Needed,Adequate,Low Stability,0,3,1
+Human Resources,Human Resources,26,5,3,Stable Long-Term Contributor,0.2,Medium,0.2,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,1,2,4
+Research & Development,Healthcare Representative,46,9,2,Promotion-Stalled,0.333333333,High,0.777777778,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,1,2,4
+Research & Development,Healthcare Representative,40,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Executive,34,10,0,Fast-Track Performer,0.4,High,0.8,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Manager,58,16,2,Promotion-Stalled,0.875,High,0.5625,0,0.875,FALSE,No Action Needed,High Need,Stable,0,2,2
+Research & Development,Laboratory Technician,35,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.4,0.6,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Healthcare Representative,40,7,4,High-Risk Stagnation,1,High,0.571428571,0.428571429,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,54,7,3,Stable Long-Term Contributor,0.142857143,Medium,0.142857143,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Executive,31,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Research Scientist,28,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,1,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Sales,Sales Representative,38,4,0,Fast-Track Performer,0,Medium,0.5,1,0.75,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,26,5,0,Fast-Track Performer,0.2,Medium,0.6,0.8,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Director,58,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Research Scientist,18,0,1,Early-Career Explorer,0,Medium,0,4,1,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Human Resources,Human Resources,31,1,1,Early-Career Explorer,0,Medium,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Human Resources,Human Resources,29,2,4,High-Risk Stagnation,1,High,1,1.5,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,1
+Sales,Sales Executive,45,8,4,High-Risk Stagnation,0.625,High,0.875,0.375,0.875,TRUE,Training + Promotion Review,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,36,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Sales,Sales Executive,43,7,4,High-Risk Stagnation,1,High,1,0.714285714,1,FALSE,No Action Needed,Adequate,Stable,0,4,1
+Research & Development,Laboratory Technician,27,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.6,0.4,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,29,11,2,Promotion-Stalled,0.272727273,Medium,0.727272727,0.272727273,0.909090909,FALSE,No Action Needed,High Need,Stable,0,4,4
+Sales,Sales Executive,32,0,3,Stable Long-Term Contributor,0,Medium,0,2,1,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,42,6,3,Stable Long-Term Contributor,0.5,High,0.5,0.166666667,0.5,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Research & Development,Laboratory Technician,47,2,4,High-Risk Stagnation,1,High,1,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Research & Development,Manufacturing Director,46,9,0,Fast-Track Performer,0.444444444,High,0.888888889,0.444444444,0.777777778,TRUE,Training + Promotion Review,Adequate,Stable,0,4,4
+Human Resources,Human Resources,28,3,4,High-Risk Stagnation,0.666666667,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,29,7,3,Stable Long-Term Contributor,0.142857143,Medium,0,0.428571429,0.857142857,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Research & Development,Laboratory Technician,42,0,1,Early-Career Explorer,0,Medium,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,3,4
+Sales,Sales Executive,32,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,2,3
+Sales,Sales Representative,27,9,0,Fast-Track Performer,0.555555556,High,0.888888889,0.555555556,0.888888889,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Human Resources,Human Resources,29,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,4
+Research & Development,Manager,43,16,2,Promotion-Stalled,0.375,High,0.75,0.125,0.875,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Research Scientist,29,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,4
+Sales,Sales Executive,46,8,2,Promotion-Stalled,0,Medium,0.875,0.25,0.875,FALSE,No Action Needed,High Need,Stable,1,2,3
+Research & Development,Research Scientist,27,7,4,High-Risk Stagnation,1,High,0.857142857,0.285714286,0.428571429,FALSE,No Action Needed,High Need,Stable,0,1,4
+Research & Development,Research Scientist,39,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Research Scientist,55,5,3,Stable Long-Term Contributor,0,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Representative,28,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,2,2
+Sales,Sales Representative,30,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,2
+Research & Development,Research Scientist,22,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,4
+Sales,Sales Executive,36,10,2,Promotion-Stalled,0.1,Medium,0.9,0.4,0.7,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,31,10,2,Promotion-Stalled,0,Medium,0.8,0.2,0.2,FALSE,No Action Needed,High Need,Low Stability,0,3,2
+Sales,Sales Executive,34,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Laboratory Technician,29,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,37,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manufacturing Director,35,3,3,Stable Long-Term Contributor,0,Medium,0.666666667,0.666666667,0.666666667,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Manufacturing Director,45,9,2,Promotion-Stalled,0.333333333,High,0.888888889,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,4,2
+Human Resources,Human Resources,36,10,3,Stable Long-Term Contributor,0,Medium,0.1,0.2,0.8,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Research Scientist,26,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Sales,Sales Executive,27,8,0,Fast-Track Performer,0,Medium,0.875,0.625,0.875,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Healthcare Representative,44,2,4,High-Risk Stagnation,1,High,0,2.5,1,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,34,5,3,Stable Long-Term Contributor,0.6,High,0.4,0.4,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Research & Development,Laboratory Technician,56,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.75,0,FALSE,No Action Needed,Adequate,Low Stability,1,4,1
+Sales,Sales Executive,36,4,3,Stable Long-Term Contributor,0.25,Medium,0.5,0.25,0.75,FALSE,No Action Needed,High Need,Stable,0,2,3
+Sales,Sales Executive,41,5,3,Stable Long-Term Contributor,0.2,Medium,0.8,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Director,42,13,2,Promotion-Stalled,0.384615385,High,0.538461538,0.230769231,0.538461538,FALSE,No Action Needed,High Need,Stable,0,1,3
+Sales,Sales Executive,31,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Sales,Sales Executive,34,4,3,Stable Long-Term Contributor,0,Medium,0.5,0.75,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Laboratory Technician,31,2,4,High-Risk Stagnation,1,High,1,0,1,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Laboratory Technician,26,7,4,High-Risk Stagnation,1,High,1,0.428571429,1,TRUE,Training + Promotion Review,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,45,4,3,Stable Long-Term Contributor,0,Medium,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Sales,Sales Executive,33,10,2,Promotion-Stalled,0,Medium,0.4,0.2,0.9,FALSE,No Action Needed,High Need,Stable,0,3,2
+Sales,Sales Executive,28,7,2,Promotion-Stalled,0,Medium,1,0.285714286,1,TRUE,Role Rotation,High Need,Stable,0,4,3
+Sales,Sales Representative,29,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,3
+Sales,Sales Executive,39,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.333333333,0.666666667,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Research Scientist,27,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,34,15,2,Promotion-Stalled,0.4,High,0.666666667,0.2,0.733333333,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,28,2,4,High-Risk Stagnation,1,High,0,0,1,FALSE,No Action Needed,High Need,Stable,1,3,4
+Research & Development,Research Scientist,47,8,0,Fast-Track Performer,0.125,Medium,0.875,0.5,0.875,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Sales,Sales Executive,56,0,1,Early-Career Explorer,0,Medium,0,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manufacturing Director,39,10,2,Promotion-Stalled,0.7,High,0,0.3,0.9,FALSE,No Action Needed,High Need,Stable,0,1,1
+Sales,Manager,58,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Scientist,32,4,3,Stable Long-Term Contributor,0,Medium,0.25,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,3,1
+Research & Development,Research Scientist,38,5,3,Stable Long-Term Contributor,0,Medium,0.4,0,0.6,FALSE,No Action Needed,High Need,Stable,0,4,2
+Research & Development,Research Director,49,5,4,High-Risk Stagnation,0.8,High,0.8,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Executive,42,0,1,Early-Career Explorer,0,Medium,0,4,1,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Human Resources,Human Resources,27,1,1,Early-Career Explorer,0,Medium,0,2,0,FALSE,No Action Needed,Adequate,Low Stability,1,2,1
+Sales,Sales Executive,35,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,2
+Research & Development,Research Scientist,28,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,31,4,3,Stable Long-Term Contributor,0.5,High,0.5,0.75,0.75,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Laboratory Technician,36,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.6,0.4,FALSE,No Action Needed,Adequate,Stable,0,2,1
+Sales,Sales Executive,34,14,2,Promotion-Stalled,0.142857143,Medium,0.571428571,0.214285714,0.071428571,FALSE,No Action Needed,High Need,Low Stability,0,4,1
+Sales,Sales Executive,34,8,2,Promotion-Stalled,0.125,Medium,0.875,0.25,0.125,TRUE,Role Rotation,High Need,Low Stability,0,3,4
+Research & Development,Laboratory Technician,26,7,0,Fast-Track Performer,1,High,1,0.857142857,0.857142857,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Healthcare Representative,29,5,0,Fast-Track Performer,0,Medium,0.6,1,0.4,FALSE,No Action Needed,Adequate,Stable,0,1,1
+Research & Development,Healthcare Representative,32,5,0,Fast-Track Performer,0.2,Medium,0.2,1.2,0.4,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Research Scientist,31,10,0,Fast-Track Performer,0.8,High,0.8,0.6,0.7,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Laboratory Technician,28,4,3,Stable Long-Term Contributor,0,Medium,0.25,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,1,4,3
+Sales,Sales Representative,38,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,1,1
+Sales,Sales Executive,35,10,2,Promotion-Stalled,0,Medium,0.8,0.2,0.9,TRUE,Role Rotation,High Need,Stable,0,4,3
+Sales,Sales Executive,27,7,0,Fast-Track Performer,0,Medium,1,0.714285714,1,TRUE,Role Rotation,Adequate,Stable,0,4,4
+Research & Development,Manufacturing Director,32,1,1,Early-Career Explorer,0,Medium,0,1,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Sales,Sales Executive,31,10,0,Fast-Track Performer,0,Medium,0.7,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Sales,Sales Executive,53,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,1,1,1
+Research & Development,Research Scientist,54,4,0,Fast-Track Performer,0.5,High,0.75,1.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Healthcare Representative,33,9,2,Promotion-Stalled,0.222222222,Medium,0.777777778,0.222222222,0.888888889,FALSE,No Action Needed,High Need,Stable,0,3,4
+Research & Development,Healthcare Representative,43,10,2,Promotion-Stalled,0,Medium,0.9,0.1,0.9,FALSE,No Action Needed,High Need,Stable,0,3,1
+Human Resources,Human Resources,38,6,3,Stable Long-Term Contributor,0.166666667,Medium,0.333333333,0.333333333,0.333333333,FALSE,No Action Needed,High Need,Stable,0,2,4
+Human Resources,Manager,55,10,2,Promotion-Stalled,0.1,Medium,0.9,0,0.4,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,31,1,1,Early-Career Explorer,0,Medium,0,4,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Director,31,11,2,Promotion-Stalled,0.363636364,High,0.636363636,0.181818182,0.727272727,TRUE,Training + Promotion Review,High Need,Stable,0,3,3
+Research & Development,Manufacturing Director,54,5,3,Stable Long-Term Contributor,0.2,Medium,0.4,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Healthcare Representative,24,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Laboratory Technician,23,5,0,Fast-Track Performer,0.2,Medium,0.4,1.2,0.8,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Research & Development,Laboratory Technician,40,10,4,High-Risk Stagnation,0.9,High,0.9,0.2,0.4,TRUE,Training + Promotion Review,High Need,Stable,0,3,4
+Sales,Sales Executive,40,11,2,Promotion-Stalled,0.454545455,High,0.727272727,0.363636364,0.909090909,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Human Resources,Human Resources,25,2,3,Stable Long-Term Contributor,0.5,High,0,1.5,1,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Laboratory Technician,30,12,0,Fast-Track Performer,0.083333333,Medium,0.666666667,0.5,0.583333333,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Laboratory Technician,25,2,3,Stable Long-Term Contributor,0,Medium,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Healthcare Representative,47,17,2,Promotion-Stalled,0.705882353,High,0.823529412,0.176470588,0.647058824,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Laboratory Technician,33,1,3,Stable Long-Term Contributor,0,Medium,1,2,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,2
+Sales,Sales Executive,38,15,2,Promotion-Stalled,0.333333333,High,0.866666667,0.2,0.533333333,FALSE,No Action Needed,High Need,Stable,0,2,4
+Sales,Sales Representative,31,2,4,High-Risk Stagnation,0.5,High,1,0.5,1,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Research & Development,Manufacturing Director,38,8,4,High-Risk Stagnation,0.875,High,0.375,0.125,0.875,FALSE,No Action Needed,High Need,Stable,0,3,1
+Research & Development,Research Scientist,42,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Research Scientist,41,5,3,Stable Long-Term Contributor,0.2,Medium,0.6,0.6,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,4
+Research & Development,Research Director,47,13,2,Promotion-Stalled,0.384615385,High,0.615384615,0.230769231,0.923076923,FALSE,No Action Needed,High Need,Stable,0,2,3
+Research & Development,Laboratory Technician,35,2,4,High-Risk Stagnation,1,High,1,1.5,1,TRUE,Role Rotation,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,22,3,3,Stable Long-Term Contributor,0.333333333,High,0.666666667,0.666666667,0.666666667,TRUE,Promotion Review,Adequate,Stable,0,3,4
+Research & Development,Research Scientist,35,10,0,Fast-Track Performer,0,Medium,0.7,0.5,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,2
+Research & Development,Healthcare Representative,33,9,0,Fast-Track Performer,0.888888889,High,0.777777778,0.666666667,0.111111111,FALSE,No Action Needed,Adequate,Low Stability,0,4,2
+Research & Development,Laboratory Technician,32,6,3,Stable Long-Term Contributor,0.666666667,High,0.333333333,0.5,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,0,2,3
+Research & Development,Laboratory Technician,40,1,1,Early-Career Explorer,0,Medium,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,0,4,1
+Sales,Sales Representative,32,2,4,High-Risk Stagnation,1,High,1,1,1,FALSE,No Action Needed,Adequate,Stable,0,2,2
+Research & Development,Research Scientist,39,7,2,Promotion-Stalled,0.142857143,Medium,1,0.285714286,1,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Research Director,38,18,2,Promotion-Stalled,0.055555556,Medium,0.888888889,0.166666667,0.611111111,FALSE,No Action Needed,High Need,Stable,0,3,2
+Sales,Sales Executive,32,14,2,Promotion-Stalled,0.357142857,High,0.714285714,0.214285714,0.5,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Research & Development,Research Director,37,16,2,Promotion-Stalled,0.375,High,0.6875,0.125,0.5,TRUE,Training + Promotion Review,High Need,Stable,0,4,3
+Sales,Sales Executive,25,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,3,1
+Sales,Sales Representative,52,9,2,Promotion-Stalled,0,Medium,0.888888889,0.333333333,0,FALSE,No Action Needed,High Need,Low Stability,0,4,1
+Research & Development,Research Scientist,44,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,2
+Sales,Sales Representative,21,2,0,Fast-Track Performer,0.5,High,1,3,1,FALSE,No Action Needed,Adequate,Stable,0,1,3
+Research & Development,Manager,39,6,3,Stable Long-Term Contributor,0.166666667,Medium,0,0.5,0.5,FALSE,No Action Needed,Adequate,Stable,0,4,4
+Sales,Sales Representative,23,1,1,Early-Career Explorer,1,High,0,3,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Sales,Sales Executive,36,9,2,Promotion-Stalled,0.333333333,High,0.777777778,0.222222222,0.444444444,FALSE,No Action Needed,High Need,Stable,0,4,1
+Research & Development,Manufacturing Director,36,4,3,Stable Long-Term Contributor,0,Medium,0.5,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Healthcare Representative,56,13,2,Promotion-Stalled,0.076923077,Medium,0.923076923,0.153846154,0.692307692,TRUE,Role Rotation,High Need,Stable,0,3,3
+Research & Development,Research Scientist,29,2,4,High-Risk Stagnation,1,High,1,1.5,1,FALSE,No Action Needed,Adequate,Stable,1,4,1
+Research & Development,Laboratory Technician,56,10,4,High-Risk Stagnation,0.9,High,0.9,0.4,0.8,FALSE,No Action Needed,Adequate,Stable,1,3,4
+Sales,Sales Executive,34,8,2,Promotion-Stalled,0.125,Medium,0.875,0.25,0.875,TRUE,Role Rotation,High Need,Stable,0,3,4
+Sales,Sales Executive,36,15,2,Promotion-Stalled,0.733333333,High,0.8,0.266666667,0.733333333,TRUE,Training + Promotion Review,High Need,Stable,0,4,4
+Sales,Sales Executive,41,5,0,Fast-Track Performer,0,Medium,0.8,1,0.8,FALSE,No Action Needed,Adequate,Stable,0,2,3
+Research & Development,Research Scientist,32,4,0,Fast-Track Performer,0.25,Medium,0.5,1,0.5,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Human Resources,Human Resources,35,9,3,Stable Long-Term Contributor,0.111111111,Medium,0,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,4,3
+Sales,Sales Executive,38,10,2,Promotion-Stalled,0.1,Medium,0.7,0.1,0.9,FALSE,No Action Needed,High Need,Stable,0,4,1
+Sales,Sales Executive,50,6,3,Stable Long-Term Contributor,0,Medium,0.5,0.5,0.166666667,FALSE,No Action Needed,Adequate,Low Stability,1,3,2
+Sales,Sales Executive,36,6,3,Stable Long-Term Contributor,0,Medium,0.5,0.333333333,0,FALSE,No Action Needed,High Need,Low Stability,0,4,2
+Sales,Sales Executive,45,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.6,0.2,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Research Scientist,40,2,4,High-Risk Stagnation,1,High,1,1,1,TRUE,Role Rotation,Adequate,Stable,0,3,3
+Research & Development,Healthcare Representative,35,10,3,Stable Long-Term Contributor,0,Medium,0.2,0.2,0.2,FALSE,No Action Needed,High Need,Low Stability,0,3,3
+Research & Development,Research Scientist,40,5,3,Stable Long-Term Contributor,0,Medium,0.6,0.4,0.4,FALSE,No Action Needed,Adequate,Stable,0,3,3
+Research & Development,Research Scientist,35,4,0,Fast-Track Performer,0.25,Medium,0.75,1.25,0.25,FALSE,No Action Needed,Adequate,Low Stability,0,4,3
+Research & Development,Laboratory Technician,29,4,3,Stable Long-Term Contributor,0,Medium,0.75,0.5,0.75,FALSE,No Action Needed,Adequate,Stable,0,2,4
+Research & Development,Research Scientist,29,5,3,Stable Long-Term Contributor,0,Medium,0.8,0.6,0.8,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Sales,Sales Executive,50,3,3,Stable Long-Term Contributor,0.666666667,High,0.666666667,1,0,FALSE,No Action Needed,Adequate,Low Stability,1,1,4
+Research & Development,Manufacturing Director,31,9,2,Promotion-Stalled,0.111111111,Medium,0.444444444,0.222222222,0.777777778,FALSE,No Action Needed,High Need,Stable,0,1,2
+Sales,Sales Representative,26,4,3,Stable Long-Term Contributor,0,Medium,0.5,0.5,0,FALSE,No Action Needed,Adequate,Low Stability,0,3,4
+Research & Development,Laboratory Technician,36,5,3,Stable Long-Term Contributor,0,Medium,0.4,0.6,0.6,FALSE,No Action Needed,Adequate,Stable,0,4,3
+Research & Development,Healthcare Representative,39,7,0,Fast-Track Performer,0.142857143,Medium,1,0.714285714,1,FALSE,No Action Needed,Adequate,Stable,0,1,4
+Research & Development,Manufacturing Director,27,6,3,Stable Long-Term Contributor,0,Medium,0.333333333,0,0.5,FALSE,No Action Needed,High Need,Stable,0,2,2
+Sales,Sales Executive,49,9,2,Promotion-Stalled,0,Medium,0.666666667,0.333333333,0.888888889,FALSE,No Action Needed,High Need,Stable,0,2,4
+Research & Development,Laboratory Technician,34,4,3,Stable Long-Term Contributor,0.25,Medium,0.75,0.75,0.5,FALSE,No Action Needed,Adequate,Stable,0,3,2
